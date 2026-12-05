@@ -236,25 +236,25 @@
  },
  {
   "group": "Diagnose the business",
-  "beyond": true,
   "q": "Is our brand getting weaker?",
   "ch": [
-   7,
-   3
+   7
   ],
   "methods": [
-   "Brand funnel from tracking surveys: awareness, consideration, preference, purchase, and the conversion rate between each step",
-   "Revenue premium: our price and volume against a store brand or generic on the same shelf",
-   "Trend tests on tracking waves with confidence intervals"
+   "Brand funnel from tracking surveys: awareness, consideration among the aware, preference among those who consider, with intervals",
+   "Weighting each wave to the category's population mix (age, region, or other quotas) before comparing waves",
+   "Comparing periods rather than single waves, and reading each funnel step as a conversion rate from the step before",
+   "Revenue premium: our price and volume against a store brand or generic on the same shelf (beyond the book)"
   ],
   "data": [
-   "Repeated tracking survey waves with the same questions and sampling",
-   "Prices and volumes for our brand and a comparable unbranded product"
+   "Repeated tracking survey waves with the same questions, plus each respondent's demographics",
+   "The population's mix on those demographics, from a source outside the survey",
+   "A record of changes in panel, fieldwork, or wording, and of campaigns and sponsorships by month"
   ],
-  "trap": "Waves differ in sample, wording or fieldwork method, and small waves bounce around. A one-wave dip is usually noise; look for a run of waves and compare against competitors measured the same way.",
+  "trap": "A change in panel or fieldwork can move the tracker as much as any campaign, and it often lands in the same month as one. Weight waves to a fixed population mix, and remember that small waves bounce around: a one-wave move is usually noise.",
   "prompts": [
-   "For each tracking wave, compute the share of respondents at each funnel step (aware, consider, prefer, bought) for every brand, with 95% confidence intervals. Chart conversion from each step to the next over time.",
-   "Test whether our consideration rate has a downward trend across waves, and whether competitors show the same trend. Report the yearly change and its interval."
+   "For each tracking wave, weight respondents so their age mix matches the population shares, then report weighted awareness with a 95% interval and a three-month rolling average. Flag any month where the raw and weighted figures differ by more than 2 points.",
+   "Using the weights, compute the share aware, the share of the aware who would consider us, and the share of those who would consider us who prefer us, for each half-year. Report each rate with an interval."
   ]
  },
  {
@@ -608,8 +608,8 @@
   "beyond": true,
   "q": "Is our social media advertising working?",
   "ch": [
-   16,
    13,
+   16,
    21
   ],
   "methods": [
@@ -626,6 +626,29 @@
   "prompts": [
    "Compare conversion rates in the exposed and holdout groups of the lift test. Report the incremental conversions, the cost per incremental conversion and a 95% interval, and compare with the platform-reported conversions.",
    "Using regions where social spend was switched off for four weeks and matched regions where it stayed on, estimate the change in sales caused by the spend, with an interval."
+  ]
+ },
+ {
+  "group": "Advertising and channels",
+  "q": "How do we measure our ads when tracking is lost (cookies, iPhone opt-outs)?",
+  "ch": [
+   13,
+   16
+  ],
+  "methods": [
+   "Tracked conversions per click by device, compared with the firm's own orders per visit by device",
+   "Geographic holdout: switch ads off in randomly chosen regions and count orders in the firm's own system",
+   "Calibrating platform reports (including modeled conversions) against the holdout result"
+  ],
+  "data": [
+   "Platform reports by channel and device: spend, clicks, tracked conversions",
+   "First-party data: the firm's own visits and orders by device",
+   "Orders by region before and during a holdout test, with the spending each region did not receive"
+  ],
+  "trap": "Lost tracking is not random. Channels whose customers use iPhones or block tracking lose more reported conversions, so cost per conversion compares tracking, not advertising. And even complete tracking counts orders that followed an ad, not orders it caused.",
+  "prompts": [
+   "For each channel, show the share of clicks from each device and the tracked conversions per 100 clicks. From our own site records, show orders per 100 visits by device, and say whether the gap is in buying or in tracking.",
+   "In a test where ads were switched off in one randomly chosen region of each matched pair, estimate the orders caused per $1,000 of spending, adjusting for each region's orders before the test, with a 95% interval. Convert it to a cost per incremental order and compare it with the platform's cost per conversion."
   ]
  },
  {
