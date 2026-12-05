@@ -62,16 +62,16 @@ print("True consideration among the aware: month 12", round(100 * truth.loc[12, 
       " month 24", round(100 * truth.loc[24, "consider"] / truth.loc[24, "aware"], 1))
 
 # Figure 7.6: awareness as reported, weighted, and true
-fig, ax = plt.subplots(figsize=(8.4, 3.8))
+fig, ax = plt.subplots(figsize=(6.6, 4.3))
 m = raw.index
 ax.fill_between(m, 100 * (raw["aware"] - half), 100 * (raw["aware"] + half), color="#cfd8e3", label="95% interval, as reported")
-ax.plot(m, 100 * raw["aware"], "o-", color="#4a6fa5", ms=3.5, lw=1.2, label="As reported")
-ax.plot(m, 100 * wtd["aware"], "s-", color="#d1495b", ms=3.5, lw=1.2, label="Weighted to population ages")
+ax.plot(m, 100 * raw["aware"], "o-", color="#4a6fa5", mfc="white", ms=4, lw=1.2, label="As reported")
+ax.plot(m, 100 * wtd["aware"], "s--", color="#9e2a3a", ms=3.5, lw=1.2, label="Weighted to population ages")
 ax.plot(truth.index, 100 * truth["aware"], color="black", lw=2, label="True")
-ax.axvline(16.5, color="grey", ls="--", lw=1); ax.text(16.7, 57.5, "sponsorship starts;\nnew survey panel", fontsize=8, color="grey")
+ax.axvline(16.5, color="grey", ls="--", lw=1); ax.text(16.7, 57.5, "sponsorship starts;\nnew survey panel", fontsize=8.5, color="dimgrey")
 ax.set_xlabel("Month"); ax.set_ylabel("Aware of Fernhollow (%)")
 ax.set_ylim(28, 62); ax.set_xticks(range(1, 25, 2))
 ax.spines[["top", "right"]].set_visible(False)
-ax.legend(loc="upper left", fontsize=8, frameon=False, ncol=2)
+ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.16), fontsize=8.5, frameon=False, ncol=2)
 fig.tight_layout()
 fig.savefig("figures/fig7_6_brand_tracker_py.png", dpi=200)

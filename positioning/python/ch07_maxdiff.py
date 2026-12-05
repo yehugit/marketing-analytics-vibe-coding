@@ -100,19 +100,20 @@ print("(prose) health share low_sugar/strong_fizz; taste:", shares.loc[["low_sug
 
 # ---- Figure 7.6: stated importance vs best-worst shares by motive ----
 order = shares["all"].sort_values().index
-fig, axes = plt.subplots(1, 2, figsize=(12, 5.4), sharey=True)
+fig, axes = plt.subplots(1, 2, figsize=(7.4, 4.0), sharey=True)   # sized for a 7x10 page
 axes[0].barh(order, mean_imp[order], color="#9aa5b1")
-axes[0].set_xlim(1, 7); axes[0].set_xlabel("Average importance rating (1 to 7)")
-axes[0].set_title("Rating scale: everything matters", fontsize=11)
+axes[0].set_xlim(1, 7); axes[0].set_xlabel("Average importance rating (1 to 7)", fontsize=8.5)
+axes[0].set_title("Rating scale: everything matters", fontsize=9)
 yy = np.arange(len(order))
-axes[1].barh(yy - 0.2, shares.loc[order, "health"], height=0.4, color="#2a7f62", label="Health-motivated")
-axes[1].barh(yy + 0.2, shares.loc[order, "taste"], height=0.4, color="#c0612b", label="Taste-motivated")
-axes[1].set_xlabel("Share of preference from best-worst choices (%)")
-axes[1].set_title("Best-worst scaling: trade-offs by motive", fontsize=11)
-axes[1].legend(frameon=False, loc="lower right")
+axes[1].barh(yy - 0.2, shares.loc[order, "health"], height=0.4, color="#1d5e48", label="Health-motivated")
+axes[1].barh(yy + 0.2, shares.loc[order, "taste"], height=0.4, color="#f2a46e", edgecolor="#9c4a1a", lw=0.5, label="Taste-motivated")
+axes[1].set_xlabel("Share of preference from best-worst choices (%)", fontsize=8.5)
+axes[1].set_title("Best-worst scaling: trade-offs by motive", fontsize=9)
+axes[1].legend(frameon=False, loc="lower right", fontsize=8)
 for ax in axes:
     ax.spines[["top", "right"]].set_visible(False)
+    ax.tick_params(labelsize=8)
 axes[0].set_yticks(yy); axes[0].set_yticklabels([o.replace("_", " ") for o in order])
 fig.tight_layout()
-fig.savefig("figures/fig7_6_bestworst_py.png", dpi=133, facecolor="white")
+fig.savefig("figures/fig7_6_bestworst_py.png", dpi=300, facecolor="white")
 print("saved figure")

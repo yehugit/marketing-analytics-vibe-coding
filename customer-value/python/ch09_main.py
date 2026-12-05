@@ -369,14 +369,15 @@ by_type = s26.groupby("type").agg(
 print(by_type.round(3))
 
 # %% hidden: Figure 9.2, true profit of an offer against predicted churn risk
-fig, ax = plt.subplots(figsize=(8, 5.3))
-for tp, col in [("disengaged", "#c0504d"), ("other", "#7f7f7f"), ("price_sensitive", "#1f6fb4")]:
+fig, ax = plt.subplots(figsize=(6.4, 4.4))
+# light, middle and dark so the three groups stay apart in black and white
+for tp, col in [("disengaged", "#f4a261"), ("other", "#8a8a8a"), ("price_sensitive", "#123b6d")]:
     g = s26[s26.type == tp]
     ax.scatter(g.p_risk, g.gain_true, s=6, alpha=0.35, color=col, label=tp.replace("_", " "))
 ax.axhline(0, color="black", linewidth=1.2)
 ax.set_xlabel("Predicted probability of not renewing")
 ax.set_ylabel("True profit from the offer ($)")
-leg = ax.legend(title="Member type", title_fontsize=15, frameon=False, markerscale=4,
+leg = ax.legend(title="Member type", title_fontsize=13, frameon=False, markerscale=4,
                 ncol=3, loc="lower center", bbox_to_anchor=(0.5, 1.0))
 for h in leg.legend_handles:
     h.set_alpha(1)

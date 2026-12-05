@@ -93,18 +93,20 @@ print("(prose) raw F1 vs wholesome, F2 vs wholesome, F3 vs premium:",
       round(p3.F1.corr(truth.wholesome), 3), round(p3.F2.corr(truth.wholesome), 3), round(p3.F3.corr(truth.premium), 3))
 
 # ---- Figure 7.4: brand positions, raw three-factor solution (F1, F2) vs centered ----
-fig, axes = plt.subplots(1, 2, figsize=(12, 5.4))
+fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.9))   # sized for a 7x10 page
 for ax, P, ttl, xl, yl in [
         (axes[0], p3, "Raw ratings: the two factors reported as separate", "Factor 1: \"healthiness\" (low = healthy)", "Factor 2: \"indulgence\" (low = indulgent)"),
         (axes[1], pos, "Centered on each respondent's average",
          "Factor 1: indulgent (right) vs wholesome (left)", "Factor 2: premium (up) vs value (down)")]:
     ax.scatter(P.F1, P.F2, s=50, color="#1f5f8b")
     for b, row in P.iterrows():
-        ax.annotate(b, (row.F1, row.F2), xytext=(5, 4), textcoords="offset points", fontsize=10)
+        off = (5, -11) if (P is p3 and b == "Larkspring") else (5, 4)   # keep two close labels apart
+        ax.annotate(b, (row.F1, row.F2), xytext=off, textcoords="offset points", fontsize=8.5)
     ax.axhline(0, color="#bbbbbb", lw=0.8); ax.axvline(0, color="#bbbbbb", lw=0.8)
-    ax.set_xlabel(xl); ax.set_ylabel(yl); ax.set_title(ttl, fontsize=11)
+    ax.set_xlabel(xl, fontsize=8.5); ax.set_ylabel(yl, fontsize=8.5); ax.set_title(ttl, fontsize=9)
+    ax.tick_params(labelsize=8)
     ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout()
 
-fig.savefig("figures/fig7_4_factor_maps_py.png", dpi=133, facecolor="white")
+fig.savefig("figures/fig7_4_factor_maps_py.png", dpi=300, facecolor="white")
 print("saved figure")

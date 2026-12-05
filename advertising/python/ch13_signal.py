@@ -7,6 +7,7 @@ import statsmodels.formula.api as smf
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib import patheffects
 
 rep = pd.read_csv("data/platform_report.csv")
 by_channel = rep.groupby("channel")[["spend", "tracked_conversions"]].sum()
@@ -33,15 +34,18 @@ print(pd.DataFrame({"platform_cost_per_conversion": by_channel["cost_per_convers
                     "true_cost_per_incremental_order": truth["true_cost_per_incremental_order"]}))
 
 # Figure 13.10
-fig, ax = plt.subplots(figsize=(7.6, 3.4))
+fig, ax = plt.subplots(figsize=(6.8, 3.4))
 labels = ["Social", "Search"]
 plat = [by_channel.loc["social", "cost_per_conversion"], by_channel.loc["search", "cost_per_conversion"]]
 true = [truth.loc["social", "true_cost_per_incremental_order"], truth.loc["search", "true_cost_per_incremental_order"]]
 y = np.arange(2)
 ax.barh(y + 0.2, plat, 0.38, color="#9aa9bd", label="Platform report: cost per tracked conversion")
 ax.barh(y - 0.2, true, 0.38, color="#2f5d8a", label="True cost per order the ads caused")
-ax.errorbar([1 / per_dollar], [-0.32], xerr=[[1 / per_dollar - 1 / low], [1 / high - 1 / per_dollar]],
-            fmt="o", color="#d1495b", capsize=4, label="Geographic holdout estimate, 95% interval")
+eb = ax.errorbar([1 / per_dollar], [-0.32], xerr=[[1 / per_dollar - 1 / low], [1 / high - 1 / per_dollar]],
+                 fmt="o", color="#b0182f", mfc="white", mec="#b0182f", ms=7, elinewidth=2, capthick=2, capsize=4,
+                 label="Geographic holdout estimate, 95% interval")
+for art in [eb.lines[0], *eb.lines[1], *eb.lines[2]]:      # white halo so the interval reads on the dark bar
+    art.set_path_effects([patheffects.withStroke(linewidth=4.5, foreground="white"), patheffects.Normal()])
 for yy, v in zip(y + 0.2, plat):
     ax.text(v + 0.8, yy, f"${v:.2f}", va="center", fontsize=9)
 for yy, v in zip(y - 0.2, true):
@@ -49,6 +53,6 @@ for yy, v in zip(y - 0.2, true):
 ax.set_yticks(y, labels); ax.invert_yaxis()
 ax.set_xlabel("Dollars per order"); ax.set_xlim(0, 58)
 ax.spines[["top", "right"]].set_visible(False)
-ax.legend(loc="lower right", fontsize=8, frameon=False)
+ax.legend(loc="lower right", fontsize=8.5, frameon=False)
 fig.tight_layout()
 fig.savefig("figures/fig13_10_signal_loss_py.png", dpi=200)

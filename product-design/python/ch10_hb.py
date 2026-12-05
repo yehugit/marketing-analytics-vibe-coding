@@ -80,15 +80,16 @@ print("check: largest r-hat, rider part-worths", full.filter(like="beta", axis=0
       " correlations", full.filter(like="corr", axis=0)["r_hat"].max())
 
 #### figure 10.2: rider-level willingness to pay, true and estimated
-fig, ax = plt.subplots(1, 2, figsize=(10, 3.6), sharey=True, dpi=160)
+fig, ax = plt.subplots(1, 2, figsize=(7.2, 3.2), sharey=True, dpi=250)   # sized for a 7x10 page
 bins = np.arange(0, 2401, 100)
 for a, w, lab in [(ax[0], w_true, "True values"), (ax[1], np.clip(w_hb, 0, 2399), "Hierarchical Bayes estimates")]:
-    a.hist(w[ind.segment == "Commuters"], bins=bins, color="#2a6f97", label="True commuters")
-    a.hist(w[ind.segment == "Weekenders"], bins=bins, color="#e0a458", alpha=0.85, label="True weekenders")
-    a.set_xlabel("Willingness to pay, 100 vs 40 miles ($)")
-    a.text(0.02, 0.95, lab, transform=a.transAxes, va="top")
+    a.hist(w[ind.segment == "Commuters"], bins=bins, color="#1b4f72", label="True commuters")
+    a.hist(w[ind.segment == "Weekenders"], bins=bins, color="#f0b46a", alpha=0.85, label="True weekenders")
+    a.set_xlabel("Willingness to pay, 100 vs 40 miles ($)", fontsize=8.5)
+    a.text(0.02, 0.97, lab, transform=a.transAxes, va="top", fontsize=9)
+    a.tick_params(labelsize=8)
     a.spines[["top", "right"]].set_visible(False)
-ax[0].set_ylabel("Riders")
-ax[1].legend(frameon=False, loc="upper right")
+ax[0].set_ylabel("Riders", fontsize=8.5)
+ax[0].legend(frameon=False, loc="upper right", fontsize=8)
 fig.tight_layout()
 fig.savefig("figures/fig10_2_hb_wtp.png", facecolor="white")

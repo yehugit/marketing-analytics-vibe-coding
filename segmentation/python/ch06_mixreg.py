@@ -98,17 +98,19 @@ print("check: k-means cluster vs true segment")
 print(pd.crosstab(truth.loc[ids, "response_segment"], test.groupby("customer_id")["cluster"].first()))
 
 #### figure 6.7: average spend by discount, k-means clusters and mixture segments
-fig, a = plt.subplots(figsize=(8.4, 3.8), dpi=200)
-cols = ["#2a6f97", "#e0a458", "#7a9e7e"]
+fig, a = plt.subplots(figsize=(6.4, 3.8), dpi=200)
+cols = ["#1b4f72", "#e0a458", "#5b8c5a"]   # dark, light, mid: still distinct in black and white
+styles = [("o", "-"), ("s", "--"), ("^", ":")]
 seg_rows = test.customer_id.map(seg_hat)
 grp_mx = test.groupby([seg_rows, "discount_pct"]).spend.mean().unstack(0)
 labels_mx = ["Segment 0 (full-price loyal)", "Segment 1 (occasional)", "Segment 2 (deal seekers)"]
 for j, k in enumerate([0, 1, 2]):
-    a.plot(grp_mx.index, grp_mx[k], "o-", color=cols[j], label=labels_mx[k])
+    a.plot(grp_mx.index, grp_mx[k], marker=styles[j][0], ls=styles[j][1], lw=1.8, ms=6,
+           color=cols[j], label=labels_mx[k])
 a.set_xlabel("Discount in the mailing (percent off)")
 a.set_xticks([0, 10, 20, 30])
 a.set_ylabel("Average spend per mailing ($)")
 a.spines[["top", "right"]].set_visible(False)
-a.legend(frameon=False, loc="center left", bbox_to_anchor=(1.01, 0.5), fontsize=9)
+a.legend(frameon=False, loc="center left", bbox_to_anchor=(0.0, 0.62))
 fig.tight_layout()
 fig.savefig("figures/fig6_7_discount_response_py.png", facecolor="white")

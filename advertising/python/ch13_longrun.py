@@ -11,6 +11,7 @@ from statsmodels.tsa.api import VAR
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.dates as mdates
 
 warnings.filterwarnings("ignore", category=FutureWarning)
 pd.set_option("display.width", 120, "display.max_columns", None)
@@ -97,23 +98,25 @@ lr_true_profit = margin * last["sales"] * truth.sales_pct.iloc[-1] / 100 - last[
 print("(prose) true profit per month:", round(lr_true_profit, 1), "true extra ads", round(last['ad_spend'] * truth.ads_pct.iloc[-1] / 100, 1))
 
 # ---- Figure 13.6 ----
-fig, axes = plt.subplots(1, 2, figsize=(12, 4.8))
+fig, axes = plt.subplots(1, 2, figsize=(7.4, 3.4))   # sized for a 7x10 page
 t = pd.PeriodIndex(mm["month"], freq="M").to_timestamp()
 axes[0].plot(t, 100 * mm["sales"] / mm["sales"].iloc[0], color="#1f5f8b", label="Sales")
 axes[0].plot(t, 100 * mm["ad_spend"] / mm["ad_spend"].iloc[0], color="#c0612b", ls="--", label="Ad spending")
-axes[0].set_ylabel("Index, January 2016 = 100"); axes[0].legend(frameon=False)
-axes[0].set_title("Both series grow over the decade", fontsize=11)
+axes[0].set_ylabel("Index, January 2016 = 100", fontsize=8.5); axes[0].legend(frameon=False, fontsize=8)
+axes[0].set_title("Both series grow over the decade", fontsize=9)
+axes[0].xaxis.set_major_locator(mdates.YearLocator(2)); axes[0].xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
 h = np.arange(37)
 axes[1].fill_between(h, 10 * lo[:, 1, 0], 10 * hi[:, 1, 0], color="#1f5f8b", alpha=0.18, label="90% band")
 axes[1].plot(h, cum[:, 1, 0], color="#1f5f8b", label="Estimated")
 axes[1].plot(h, truth["sales_pct"], color="black", ls=":", label="True")
 axes[1].axhline(level.params["log_ads"] * 10, color="#c0612b", ls="--", lw=1)
-axes[1].text(36, level.params["log_ads"] * 10 - 0.6, "Level regression's answer", ha="right", fontsize=9, color="#c0612b")
-axes[1].set_xlabel("Months after a 10% rise in ad spending"); axes[1].set_ylabel("Change in sales (%)")
-axes[1].set_title("Response of sales: a small, lasting step", fontsize=11)
-axes[1].legend(frameon=False, loc="center right")
+axes[1].text(36, level.params["log_ads"] * 10 - 0.6, "Level regression's answer", ha="right", fontsize=8, color="#c0612b")
+axes[1].set_xlabel("Months after a 10% rise in ad spending", fontsize=8.5); axes[1].set_ylabel("Change in sales (%)", fontsize=8.5)
+axes[1].set_title("Response of sales: a small, lasting step", fontsize=9)
+axes[1].legend(frameon=False, loc="center right", fontsize=8)
 for ax in axes:
     ax.spines[["top", "right"]].set_visible(False)
+    ax.tick_params(labelsize=8)
 fig.tight_layout()
-fig.savefig("figures/fig13_6_longrun_py.png", dpi=133, facecolor="white")
+fig.savefig("figures/fig13_6_longrun_py.png", dpi=300, facecolor="white")
 print("saved figure")
