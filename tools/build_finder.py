@@ -39,7 +39,7 @@ function show(i){const q=Q[i];document.querySelectorAll('.q').forEach(b=>b.setAt
  <h3>Methods</h3><ul>${q.methods.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
  <h3>Watch for</h3><div class="trap">${esc(q.trap)}</div>
  <h3>Prompts to start from</h3>${q.prompts.map(p=>`<div class="prompt"><button>Copy</button>${esc(p)}</div>`).join('')}
- <p class="note">Replace the file and column names with your own. Check every result before you report it.</p>`;
+ <p class="note">Describe your own data to the assistant along with the prompt. Check every result before you report it.</p>`;
  det.querySelectorAll('.prompt button').forEach((b,k)=>b.onclick=()=>{navigator.clipboard.writeText(q.prompts[k]);b.textContent='Copied'});
  history.replaceState(null,'','#q'+i);}
 function render(){const t=s.value.toLowerCase();let g='',h='';
