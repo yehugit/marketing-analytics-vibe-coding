@@ -23,10 +23,11 @@ input{width:100%;font:16px system-ui,sans-serif;padding:9px 12px;border:1px soli
 .trap{border-left:3px solid var(--warn);padding:6px 12px;background:#fbf4f0}
 .prompt{background:#f4f6f9;border-radius:8px;padding:12px 76px 12px 14px;margin:8px 0;font-size:15px;position:relative}
 .prompt button{position:absolute;top:8px;right:8px;font:12px system-ui,sans-serif;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
+.tag{font:600 11px system-ui,sans-serif;color:#7a5200;background:#fdf1d8;border-radius:4px;padding:1px 6px;white-space:nowrap}
 .note{font:13px system-ui,sans-serif;color:var(--muted)}ul{margin:4px 0;padding-left:1.2em}
 </style></head><body><header><span class="title">Marketing Analytics with Vibe Coding</span>
 <a href="../index.html">Home</a><a href="../exercises/index.html">Exercises</a></header><main>
-<h1>What do you want to know?</h1><p class="lead">Pick the question you are trying to answer. You will see the data it takes, the methods that answer it, the trap to watch for, and prompts to start from.</p>
+<h1>What do you want to know?</h1><p class="lead">Pick the question you are trying to answer. You will see the data it takes, the methods that answer it, the trap to watch for, and prompts to start from. Questions marked Beyond the book are not covered in the book; they point to the chapters whose methods they build on.</p>
 <div><input id="s" placeholder="Search questions, methods, or data" aria-label="Search"><div id="list"></div></div>
 <section id="detail" aria-live="polite"></section></main>
 <script>
@@ -34,7 +35,7 @@ const Q=__DATA__, T=__TITLES__;
 const list=document.getElementById('list'), det=document.getElementById('detail'), s=document.getElementById('s');
 const esc=t=>t.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 function show(i){const q=Q[i];document.querySelectorAll('.q').forEach(b=>b.setAttribute('aria-selected',b.dataset.i==i));
- det.innerHTML=`<h2>${esc(q.q)}</h2><div class="ch">${q.ch.map(c=>`Chapter ${c}: ${T[c]}`).join(' &middot; ')}</div>
+ det.innerHTML=`<h2>${esc(q.q)}</h2><div class="ch">${q.beyond?'<span class="tag">Beyond the book</span> Builds on ':''}${q.ch.map(c=>`Chapter ${c}: ${T[c]}`).join(' &middot; ')}</div>
  <h3>Data you need</h3><ul>${q.data.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
  <h3>Methods</h3><ul>${q.methods.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>
  <h3>Watch for</h3><div class="trap">${esc(q.trap)}</div>
@@ -43,9 +44,9 @@ function show(i){const q=Q[i];document.querySelectorAll('.q').forEach(b=>b.setAt
  det.querySelectorAll('.prompt button').forEach((b,k)=>b.onclick=()=>{navigator.clipboard.writeText(q.prompts[k]);b.textContent='Copied'});
  history.replaceState(null,'','#q'+i);}
 function render(){const t=s.value.toLowerCase();let g='',h='';
- Q.forEach((q,i)=>{const hay=(q.q+' '+q.methods.join(' ')+' '+q.data.join(' ')).toLowerCase();if(t&&!hay.includes(t))return;
+ Q.forEach((q,i)=>{const hay=((q.beyond?'beyond the book ':'')+q.q+' '+q.methods.join(' ')+' '+q.data.join(' ')).toLowerCase();if(t&&!hay.includes(t))return;
   if(q.group!==g){g=q.group;h+=`<div class="grp">${esc(g)}</div>`}
-  h+=`<button class="q" data-i="${i}">${esc(q.q)}</button>`});
+  h+=`<button class="q" data-i="${i}">${esc(q.q)}${q.beyond?' <span class="tag">Beyond the book</span>':''}</button>`});
  list.innerHTML=h||'<p class="note">No question matches. Try a method or a kind of data.</p>';
  list.querySelectorAll('.q').forEach(b=>b.onclick=()=>show(+b.dataset.i));}
 s.oninput=render;render();const m=location.hash.match(/^#q(\\d+)/);show(m?+m[1]:0);
