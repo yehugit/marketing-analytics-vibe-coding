@@ -1,0 +1,58 @@
+fig,panel,kind,label,x,y
+7.1,Unscaled ratings,brand,Coralith,-29.773,0.259
+7.1,Unscaled ratings,brand,Fennoway,-11.867,-3.378
+7.1,Unscaled ratings,brand,Halcyra,13.343,-2.868
+7.1,Unscaled ratings,brand,Larkspring,-25.82,1.956
+7.1,Unscaled ratings,brand,Marrowbay,31.684,0.795
+7.1,Unscaled ratings,brand,Quenby,-4.721,2.544
+7.1,Unscaled ratings,brand,Silvane,3.599,-1.347
+7.1,Unscaled ratings,brand,Tidewick,23.555,2.039
+7.2,Standardized ratings,brand,Coralith,1.45,-2.157
+7.2,Standardized ratings,brand,Fennoway,-2.811,-2.171
+7.2,Standardized ratings,brand,Halcyra,-3.558,1.094
+7.2,Standardized ratings,brand,Larkspring,2.946,-1.158
+7.2,Standardized ratings,brand,Marrowbay,-0.103,0.593
+7.2,Standardized ratings,brand,Quenby,2.589,1.062
+7.2,Standardized ratings,brand,Silvane,-1.615,0.506
+7.2,Standardized ratings,brand,Tidewick,1.102,2.231
+7.2,Standardized ratings,attribute,natural,1.224,0.09
+7.2,Standardized ratings,attribute,low_sugar,1.207,0.323
+7.2,Standardized ratings,attribute,healthy,1.215,0.242
+7.2,Standardized ratings,attribute,sweet,-1.194,-0.417
+7.2,Standardized ratings,attribute,bold_flavor,-1.0,-1.05
+7.2,Standardized ratings,attribute,fun,-1.222,0.111
+7.2,Standardized ratings,attribute,premium_feel,0.536,-1.619
+7.2,Standardized ratings,attribute,good_value,-0.442,1.663
+7.2,Standardized ratings,attribute,fizz,-0.411,1.467
+7.3,Raw switching counts,brand,Larkspring,-2221.259,5811.732
+7.3,Raw switching counts,brand,Tidewick,-5228.612,1144.242
+7.3,Raw switching counts,brand,Fennoway,8089.71,-5675.061
+7.3,Raw switching counts,brand,Halcyra,-3153.902,-6123.346
+7.3,Raw switching counts,brand,Marrowbay,-4633.739,2971.875
+7.3,Raw switching counts,brand,Coralith,5826.887,6528.259
+7.3,Raw switching counts,brand,Silvane,-4004.314,-4933.158
+7.3,Raw switching counts,brand,Quenby,5325.229,275.458
+7.3,Switching relative to size,brand,Larkspring,0.591,0.247
+7.3,Switching relative to size,brand,Tidewick,0.142,-0.687
+7.3,Switching relative to size,brand,Fennoway,-0.635,0.651
+7.3,Switching relative to size,brand,Halcyra,-0.969,-0.277
+7.3,Switching relative to size,brand,Marrowbay,-0.059,0.054
+7.3,Switching relative to size,brand,Coralith,0.602,1.146
+7.3,Switching relative to size,brand,Silvane,-0.768,-0.35
+7.3,Switching relative to size,brand,Quenby,1.096,-0.784
+7.4,Raw word counts,brand,Larkspring,-3.714,-0.703
+7.4,Raw word counts,brand,Tidewick,-3.594,-0.636
+7.4,Raw word counts,brand,Fennoway,-8.956,3.052
+7.4,Raw word counts,brand,Halcyra,-3.856,1.257
+7.4,Raw word counts,brand,Marrowbay,-4.542,0.06
+7.4,Raw word counts,brand,Coralith,-9.336,-0.232
+7.4,Raw word counts,brand,Silvane,-3.881,0.817
+7.4,Raw word counts,brand,Quenby,-8.187,-2.846
+7.4,"tf-idf, normalized, centered",brand,Larkspring,-0.279,-0.05
+7.4,"tf-idf, normalized, centered",brand,Tidewick,0.059,0.278
+7.4,"tf-idf, normalized, centered",brand,Fennoway,0.261,-0.487
+7.4,"tf-idf, normalized, centered",brand,Halcyra,0.441,-0.085
+7.4,"tf-idf, normalized, centered",brand,Marrowbay,-0.005,-0.105
+7.4,"tf-idf, normalized, centered",brand,Coralith,-0.332,-0.347
+7.4,"tf-idf, normalized, centered",brand,Silvane,0.341,-0.046
+7.4,"tf-idf, normalized, centered",brand,Quenby,-0.254,0.312

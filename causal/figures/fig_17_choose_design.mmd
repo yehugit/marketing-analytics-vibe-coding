@@ -1,0 +1,11 @@
+flowchart TD
+  Q1{"Did chance decide<br/>who was treated?"} -->|yes| E["Experiment<br/>Chapter 16"]
+  Q1 -->|no| Q2{"Treatment set by a cutoff<br/>on a measured score?"}
+  Q2 -->|yes| RD["Regression discontinuity"]
+  Q2 -->|no| Q3{"Only one treated unit?"}
+  Q3 -->|yes| SC["Synthetic control"]
+  Q3 -->|no| Q4{"Untreated units that moved<br/>in step before treatment?"}
+  Q4 -->|yes| DID["Difference-in-differences<br/>group-time if staggered"]
+  Q4 -->|no| Q5{"A factor that moves the<br/>treatment and nothing else?"}
+  Q5 -->|yes| IV["Instrumental variable"]
+  Q5 -->|no| N["No credible estimate:<br/>plan a test"]

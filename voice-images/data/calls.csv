@@ -1,0 +1,241 @@
+call_id,file,complaint_text,churned_90d
+1,call_001.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+2,call_002.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+3,call_003.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+4,call_004.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,1
+5,call_005.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+6,call_006.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+7,call_007.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+8,call_008.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+9,call_009.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+10,call_010.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+11,call_011.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+12,call_012.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+13,call_013.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+14,call_014.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+15,call_015.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+16,call_016.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+17,call_017.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+18,call_018.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+19,call_019.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+20,call_020.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+21,call_021.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+22,call_022.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+23,call_023.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+24,call_024.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+25,call_025.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+26,call_026.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+27,call_027.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+28,call_028.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+29,call_029.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+30,call_030.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+31,call_031.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+32,call_032.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+33,call_033.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+34,call_034.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+35,call_035.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+36,call_036.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+37,call_037.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+38,call_038.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+39,call_039.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+40,call_040.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+41,call_041.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+42,call_042.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+43,call_043.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+44,call_044.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+45,call_045.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+46,call_046.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+47,call_047.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+48,call_048.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+49,call_049.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+50,call_050.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+51,call_051.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+52,call_052.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+53,call_053.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+54,call_054.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+55,call_055.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+56,call_056.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+57,call_057.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+58,call_058.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+59,call_059.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+60,call_060.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+61,call_061.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+62,call_062.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+63,call_063.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+64,call_064.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+65,call_065.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+66,call_066.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+67,call_067.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+68,call_068.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+69,call_069.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+70,call_070.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+71,call_071.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+72,call_072.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+73,call_073.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+74,call_074.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+75,call_075.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+76,call_076.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+77,call_077.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+78,call_078.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+79,call_079.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+80,call_080.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+81,call_081.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+82,call_082.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+83,call_083.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+84,call_084.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+85,call_085.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+86,call_086.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+87,call_087.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+88,call_088.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+89,call_089.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+90,call_090.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+91,call_091.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+92,call_092.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+93,call_093.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+94,call_094.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+95,call_095.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+96,call_096.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+97,call_097.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+98,call_098.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+99,call_099.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+100,call_100.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+101,call_101.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+102,call_102.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+103,call_103.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+104,call_104.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+105,call_105.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+106,call_106.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+107,call_107.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+108,call_108.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+109,call_109.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+110,call_110.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+111,call_111.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+112,call_112.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+113,call_113.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+114,call_114.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+115,call_115.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+116,call_116.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+117,call_117.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+118,call_118.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+119,call_119.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+120,call_120.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+121,call_121.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+122,call_122.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+123,call_123.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+124,call_124.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+125,call_125.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+126,call_126.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+127,call_127.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+128,call_128.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+129,call_129.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+130,call_130.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+131,call_131.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+132,call_132.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+133,call_133.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+134,call_134.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+135,call_135.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+136,call_136.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+137,call_137.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+138,call_138.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+139,call_139.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,1
+140,call_140.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+141,call_141.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+142,call_142.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+143,call_143.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+144,call_144.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+145,call_145.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+146,call_146.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+147,call_147.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+148,call_148.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+149,call_149.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+150,call_150.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+151,call_151.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+152,call_152.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+153,call_153.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+154,call_154.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,1
+155,call_155.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+156,call_156.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+157,call_157.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+158,call_158.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+159,call_159.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,1
+160,call_160.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+161,call_161.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+162,call_162.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+163,call_163.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+164,call_164.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,1
+165,call_165.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+166,call_166.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+167,call_167.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+168,call_168.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+169,call_169.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+170,call_170.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+171,call_171.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+172,call_172.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+173,call_173.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+174,call_174.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+175,call_175.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+176,call_176.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+177,call_177.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+178,call_178.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+179,call_179.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,1
+180,call_180.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+181,call_181.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+182,call_182.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+183,call_183.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+184,call_184.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+185,call_185.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+186,call_186.wav,I was charged twice this month and nobody can tell me why I want it fixed today,1
+187,call_187.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+188,call_188.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+189,call_189.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+190,call_190.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+191,call_191.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+192,call_192.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+193,call_193.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+194,call_194.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+195,call_195.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+196,call_196.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+197,call_197.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+198,call_198.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,1
+199,call_199.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,1
+200,call_200.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+201,call_201.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+202,call_202.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+203,call_203.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+204,call_204.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+205,call_205.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+206,call_206.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+207,call_207.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+208,call_208.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+209,call_209.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+210,call_210.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+211,call_211.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+212,call_212.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+213,call_213.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+214,call_214.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+215,call_215.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+216,call_216.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+217,call_217.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+218,call_218.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+219,call_219.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+220,call_220.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+221,call_221.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+222,call_222.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+223,call_223.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+224,call_224.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+225,call_225.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+226,call_226.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+227,call_227.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+228,call_228.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+229,call_229.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+230,call_230.wav,My data stopped working on Friday the app says everything is fine but it is not,1
+231,call_231.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+232,call_232.wav,My phone has had no signal for a week I already called about this and nothing has changed,0
+233,call_233.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+234,call_234.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+235,call_235.wav,My data stopped working on Friday the app says everything is fine but it is not,0
+236,call_236.wav,I was charged twice this month and nobody can tell me why I want it fixed today,0
+237,call_237.wav,My phone has had no signal for a week I already called about this and nothing has changed,1
+238,call_238.wav,The bill says I owe forty dollars more than the plan I signed up for can you explain that,0
+239,call_239.wav,I was promised a discount when I renewed it is not on my bill I need someone to look at it,0
+240,call_240.wav,My data stopped working on Friday the app says everything is fine but it is not,0

@@ -1,0 +1,26 @@
+store_id,region,address_version
+T01,Northeast,current
+T02,Northeast,current
+T03,Northeast,current
+T04,Northeast,current
+T05,Northeast,current
+T06,Northeast,current
+T07,Southeast,current
+T08,Southeast,current
+T09,Southeast,current
+T09,Southeast,before relocation
+T10,Southeast,current
+T11,Southeast,current
+T12,Southeast,current
+T13,Midwest,current
+T14,Midwest,current
+T15,Midwest,current
+T16,Midwest,current
+T17,Midwest,current
+T18,Midwest,current
+T19,West,current
+T20,West,current
+T21,West,current
+T22,West,current
+T23,West,current
+T24,West,current

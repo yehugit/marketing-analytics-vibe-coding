@@ -1,0 +1,178 @@
+
+==== 1. Stratified random assignment of 120 stores ====
+promo    0   1
+size          
+large   27  13
+medium  27  13
+small   27  13
+
+==== 2. Sample size and power ====
+Per group for 3.2% -> 3.52%: 49750 visitors
+Per group for 3.2% -> 3.36%: 194502 visitors
+Days at 4,000 per group per day: 12.4 and 48.6
+Simulated power at n = 49750: 0.805
+Simulated power at n = 24875: 0.494
+Simulated false positive rate at n = 49750, no effect: 0.048
+
+==== 3. Checkout test after 28 days ====
+Rates: new 3.197%, old 3.144%
+z = 0.726, p = 0.4677
+95% CI for the difference: -0.091 to 0.199 points
+
+==== 4. Product page test: the naive analysis ====
+          visitors  orders   rate
+group                            
+control      99659    4014  4.028
+new_page     88379    3859  4.366
+Lift 0.338 points, p = 0.0003, 95% CI 0.157 to 0.520 points
+
+==== 5. Sample ratio check ====
+Visitors 99659 vs 88379; share in new page 0.4700; chi-square p = 3.55e-149
+
+==== 6. Balance check ====
+          old_app_share  mean_prior_orders
+group                                     
+control          0.2001              1.398
+new_page         0.0905              1.400
+
+==== 7. Current-app visitors only ====
+          visitors  orders   rate
+group                            
+control      79714    3717  4.663
+new_page     80382    3711  4.617
+Ratio check among current-app visitors: p = 0.095
+Lift -0.046 points, p = 0.660, 95% CI -0.252 to 0.160 points
+
+==== 8. Checkout test: daily looks ====
+ day  old_rate  new_rate  p_value
+   1      3.58      3.60    0.960
+   2      3.09      3.34    0.370
+   3      3.00      3.30    0.192
+   4      2.99      3.30    0.110
+   5      2.94      3.27    0.059
+   6      2.91      3.28    0.021
+   7      2.97      3.23    0.075
+   8      3.00      3.24    0.088
+  14      3.10      3.23    0.193
+  21      3.13      3.21    0.319
+  28      3.14      3.20    0.468
+First day with p < 0.05: 6
+
+==== 9. Peeking: 2,000 tests with no true effect ====
+Declared a winner, one look at day 28:      4.6%
+Declared a winner, weekly looks (4):        11.8%
+Declared a winner, daily looks (28):        26.4%
+Of daily-look false winners, share found by day 7: 57.9%
+Per-look threshold that keeps daily peeking at 5%: 0.0074
+
+==== 10. Monitoring rules: 4,000 tests with no effect and 4,000 with a 0.2-point lift ====
+              false_winners_pct  power_pct  mean_stop_day_when_found
+once_day28                 4.88      75.42                     28.00
+daily_peek                28.12      86.35                     10.10
+pocock_wk                  4.58      67.90                     17.49
+obf_wk                     4.95      74.58                     21.89
+always_valid               1.78      42.18                     16.28
+Opening checkout test, always-valid p on days 6, 14, 28: 0.271 0.271 0.271; minimum 0.271
+
+==== 11. Store promotion test ====
+       stores  before  during  sd_change  mean_change
+promo                                                
+0          81  113.19  120.65       8.32         7.46
+1          39  116.20  140.94      13.86        24.75
+Before-after, test stores only: 24.75
+During period, test minus control: 20.30
+Difference in differences: 17.29
+Welch t-test: t = 7.188, df = 51.6, p = 2.58e-09, 95% CI 12.46 to 22.11
+
+==== 12. Return on the promotion ====
+Return at estimate 17.29: 12.9%
+Return at low end 12.46: -18.6%
+Return at high end 22.11: 44.5%
+Break-even lift: 15.31 units a day
+
+==== 13. Coupon test: overall ====
+        customers  buyers   rate
+coupon                          
+0           19838    3353  16.90
+1           20162    3795  18.82
+Lift 1.92 points, p = 5.4e-07, 95% CI 1.17 to 2.67 points
+
+==== 14. Searching 20 region-by-age cells ====
+   region age_group  customers  lift  p_value
+  Midwest     45-54       1997  4.75   0.0050
+  Pacific     18-34       2010  4.02   0.0168
+Southeast       55+       1995  3.78   0.0304
+  Midwest       55+       2037  3.52   0.0366
+Southeast     35-44       1922  3.34   0.0530
+Cells with p < 0.05: 4 of 20
+Winning cells: 8039 customers, pooled observed lift 4.01 points; average of the four cell lifts 4.02
+Smallest p-value 0.0050 vs Bonferroni threshold 0.0025
+P(at least one p < 0.05 in 20 independent null tests): 64.2%
+Per-cell power with about 1000 customers per arm: 13.9%; expected cells with p < 0.05: 2.8 of 20
+Figure 16.2: intervals excluding 0: 4; intervals containing the true 1.5: 19 of 20
+
+==== 15. Do the cells differ? Likelihood ratio test ====
+Coupon effect differs across the 20 cells? LR chi-square = 18.0 on 19 df, p = 0.523
+
+==== 16. Lapsed versus active customers ====
+ lapsed  customers  rate_no_coupon  rate_coupon  lift  ci_low  ci_high  p_value
+      0      27847           21.71        22.31  0.60   -0.37     1.57 2.26e-01
+      1      12153            6.13        10.65  4.52    3.54     5.50 2.34e-19
+Difference in lifts (lapsed minus active): 3.92 points, z = 5.55, p = 2.8e-08
+Coupon effect differs by lapsed status? LR chi-square = 60.7 on 1 df, p = 6.53e-15
+
+==== 17. Gain per 1,000 customers mailed ====
+Everyone: -1020 dollars per 1,000 customers
+lapsed
+0   -1636.0
+1     300.0
+True expected gain per 1,000: everyone -1112, lapsed 400, active -1760
+
+==== 18. Four-headline banner test: fixed split, epsilon-greedy, Thompson sampling ====
+fixed     clicks  1335  regret  110.3  share to C  24.7%  winner C (observed 3.72%, true 3.60%)
+egreedy   clicks  1449  regret   19.3  share to C  87.8%  winner C (observed 3.66%, true 3.60%)
+thompson  clicks  1343  regret   68.5  share to C  48.6%  winner C (observed 3.52%, true 3.60%)
+           regret  share_best  picked_best
+design                                    
+fixed     109.993       0.250        0.720
+egreedy    58.605       0.498        0.642
+thompson   60.546       0.496        0.758
+arm  true_pct  shown  observed_pct
+  A       3.0   5906          3.03
+  B       3.3   3743          3.07
+  C       3.6  19452          3.52
+  D       3.4  10899          3.35
+Thompson run, batches 1-10: views and observed rate (%) per headline
+        n    y  rate
+arm                 
+A    2866   93  3.24
+B    1076   30  2.79
+C    4188  139  3.32
+D    1870   60  3.21
+Thompson run, views of each headline in batches 1-10, 11-20, 21-30, 31-40:
+quarter     1     2     3     4
+arm                            
+A        2866  2415   410   215
+B        1076   869   633  1165
+C        4188  3428  6237  5599
+D        1870  3288  2720  3021
+          mean_regret  share_best  picked_best  winner_over_pts  loser_under_pts  reported_lead_pts  true_lead_pts
+policy                                                                                                            
+fixed         109.993       0.250        0.720            0.108           -0.037              0.213          0.129
+egreedy        58.605       0.498        0.642            0.040           -0.196              0.226          0.160
+thompson       60.546       0.496        0.758            0.048           -0.230              0.235          0.177
+
+==== 19. Seasonal banner test: naive comparison ====
+Share of traffic to B in batches 1, 10, 20, 30: [0.496, 0.95, 0.95, 0.95]
+Rates: A 3.50  B 4.35
+Click rate in batches 1-10 and 21-30: 3.52 4.84
+
+==== 20. Seasonal banner test: weighted and within-batch estimates ====
+Estimated lift (points): naive 0.85  IPW 0.38  within-batch 0.40  true 0.30
+300 repetitions, mean and sd of estimated lift in points:
+      naive    ipw  within_batch
+mean  0.713  0.284         0.281
+std   0.505  0.320         0.319
+
+==== Exercise snippet (planted error): daily rows treated as independent ====
+ConfidenceInterval(low=np.float64(15.592243271905845), high=np.float64(17.95082415449491))

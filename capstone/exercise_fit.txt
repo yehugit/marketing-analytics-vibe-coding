@@ -1,0 +1,2 @@
+Default minimize, no bounds        R2 0.957 carryover 0.58 per dollar [2.6  2.41 1.32 0.  ]
+   K values: [2.34400000e+02 9.65000000e+02 5.02656821e+08 2.93330000e+03]  converged: False - Desired error not necessarily achieved due to precision loss.

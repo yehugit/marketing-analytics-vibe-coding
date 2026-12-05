@@ -1,0 +1,13 @@
+"parameter","value"
+"intercept",5.4
+"log_price",-1.8
+"display",0.3
+"feature",0.1
+"disp_x_price",-0.6
+"log1p_ad",0.08
+"log_income",1
+"region_NE",0.1
+"region_MW",-0.05
+"region_S",-0.15
+"holiday",0.2
+"sigma",0.15

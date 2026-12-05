@@ -1,0 +1,17 @@
+"parameter","value"
+"intercept",-0.35
+"tenure1",0.9
+"tenure2",0.35
+"tenure_trend",-0.06
+"books_12m",-0.22
+"months_since",0.11
+"autorenew",-1.1
+"discount_join",0.35
+"service_contact",0.25
+"logins_q4",-0.05
+"offer_price_sensitive",-1.2
+"offer_disengaged",0
+"offer_other",-0.3
+"credit",20
+"margin",70
+"discount_rate",0.1

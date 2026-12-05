@@ -1,0 +1,31 @@
+"product_id","product","category","price"
+1,"Ground coffee","Coffee and Tea",14
+2,"Whole bean coffee","Coffee and Tea",16
+3,"Green tea","Coffee and Tea",9
+4,"Black tea","Coffee and Tea",8
+5,"Cocoa","Coffee and Tea",11
+6,"Bread flour","Baking",7
+7,"Cake flour","Baking",6
+8,"Vanilla extract","Baking",12
+9,"Baking chocolate","Baking",10
+10,"Yeast","Baking",5
+11,"Dried pasta","Pasta and Sauces",4
+12,"Fresh pasta","Pasta and Sauces",8
+13,"Pasta sauce","Pasta and Sauces",7
+14,"Pesto","Pasta and Sauces",9
+15,"Parmesan","Pasta and Sauces",15
+16,"Smoked paprika","Spices",6
+17,"Saffron","Spices",24
+18,"Truffle salt","Spices",18
+19,"Cinnamon","Spices",5
+20,"Chili flakes","Spices",5
+21,"Almonds","Snacks",11
+22,"Dark chocolate bar","Snacks",6
+23,"Crackers","Snacks",5
+24,"Dried mango","Snacks",8
+25,"Granola","Snacks",9
+26,"Chef knife","Cookware",65
+27,"Cast iron pan","Cookware",45
+28,"Pasta maker","Cookware",70
+29,"Kitchen scale","Cookware",35
+30,"Spice grinder","Cookware",30

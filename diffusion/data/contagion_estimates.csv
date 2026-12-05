@@ -1,0 +1,7 @@
+"world","model","log_odds","se","odds_ratio"
+"A (no contagion)","naive",0.498,0.101,1.64
+"A (no contagion)","with_workouts",0.216,0.104,1.24
+"A (no contagion)","with_true_trait",-0.043,0.107,0.96
+"B (contagion)","naive",1.213,0.087,3.36
+"B (contagion)","with_workouts",0.991,0.089,2.69
+"B (contagion)","with_true_trait",0.811,0.09,2.25

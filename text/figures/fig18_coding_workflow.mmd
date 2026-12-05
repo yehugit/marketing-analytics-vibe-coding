@@ -1,0 +1,9 @@
+flowchart TD
+  A["Write the codebook"] --> B["Pick 40 example reviews<br/>for the prompt"]
+  B --> C["Assistant codes all 2,791 reviews"]
+  C --> D["Draw 300 fresh reviews<br/>(none of the 40)"]
+  D --> E["Two people code them<br/>from the codebook alone"]
+  E --> F["Compare: kappa and<br/>confusion matrix"]
+  F -->|"errors scattered"| G["Analyze the codes"]
+  F -->|"systematic error"| H["Revise the codebook,<br/>recode, new sample"]
+  H --> C

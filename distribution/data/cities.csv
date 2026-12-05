@@ -1,0 +1,50 @@
+"city","state","lat","lon","truckloads"
+"New York","NY",40.6667,-73.9333,5
+"Los Angeles","CA",34.0167,-118.4167,11
+"Chicago","IL",41.8333,-87.6833,5
+"Houston","TX",29.7833,-95.3833,3
+"Phoenix","AZ",33.5667,-112.0833,2
+"Philadelphia","PA",40.0167,-75.1333,2
+"San Antonio","TX",29.4667,-98.5167,3
+"San Diego","CA",32.8167,-117.1333,2
+"Dallas","TX",32.7833,-96.7667,3
+"Jacksonville","FL",30.3333,-81.6667,1
+"Austin","TX",30.3,-97.75,1
+"San Jose","CA",37.3,-121.8167,1
+"Charlotte","NC",35.2167,-80.8333,1
+"Columbus","OH",39.9833,-82.9833,1
+"Indianapolis","IN",39.7833,-86.15,1
+"San Francisco","CA",37.7333,-123.0333,1
+"Seattle","WA",47.6167,-122.35,1
+"Denver","CO",39.7667,-104.8833,2
+"Nashville","TN",36.1667,-86.7833,1
+"Oklahoma City","OK",35.4667,-97.5167,1
+"Washington","DC",38.9,-77.0167,1
+"El Paso","TX",31.85,-106.4333,1
+"Las Vegas","NV",36.2333,-115.2667,2
+"Boston","MA",42.3333,-71.0167,1
+"Detroit","MI",42.3833,-83.1,1
+"Louisville","KY",38.1667,-85.65,1
+"Portland","OR",45.5333,-122.65,2
+"Memphis","TN",35.1167,-89.9667,1
+"Baltimore","MD",39.3,-76.6167,1
+"Milwaukee","WI",43.0667,-87.9667,1
+"Albuquerque","NM",35.1,-106.65,1
+"Fresno","CA",36.7833,-119.7833,1
+"Tucson","AZ",32.15,-110.8667,1
+"Sacramento","CA",38.5667,-121.4667,1
+"Atlanta","GA",33.7667,-84.4167,1
+"Kansas City","MO",39.1167,-94.5667,1
+"Raleigh","NC",35.8333,-78.6333,1
+"Colorado Springs","CO",38.8667,-104.7667,1
+"Miami","FL",25.7833,-80.2167,1
+"Omaha","NE",41.2667,-96.05,1
+"Virginia Beach","VA",36.7833,-76.0333,1
+"Minneapolis","MN",44.9667,-93.2667,1
+"Tulsa","OK",36.1333,-95.9,1
+"Tampa","FL",27.9667,-82.4667,1
+"Wichita","KS",37.6833,-97.35,1
+"Cleveland","OH",41.4833,-81.6833,1
+"New Orleans","LA",30.05,-89.9333,1
+"Orlando","FL",28.4167,-81.25,1
+"Lexington","KY",38.0333,-84.4667,1

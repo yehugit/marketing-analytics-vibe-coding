@@ -1,0 +1,45 @@
+ call_id  churned_90d  f0_greeting_hz  f0_complaint_hz  pitch_rise_semitones  long_pauses  pause_sec  words_per_sec
+       1            0            99.7             90.4                  -1.7            2       0.95           3.14
+       2            1           101.5            103.3                   0.3            2       2.02           3.71
+       3            1            98.0            108.8                   1.8            2       2.07           4.15
+       4            1            99.2            109.4                   1.7            2       2.04           4.76
+         calls  churn_rate
+flag_v1                   
+0          131       0.214
+1          109       0.248
+Correlation of score with churn: 0.089
+Calls by complaint pitch (Hz):
+f0_complaint_hz
+(60, 80]       0
+(80, 100]     71
+(100, 120]    50
+(120, 140]     5
+(140, 160]     0
+(160, 180]    13
+(180, 200]    44
+(200, 220]    29
+(220, 240]    25
+(240, 260]     3
+         calls  churn_rate
+flag_v2                   
+0          135       0.089
+1          105       0.410
+Correlation of index with churn: 0.326
+  photo_id listing_id  brightness  white_border_share  border_sd
+L001_1.png       L001       99.90                 0.0      22.29
+L001_2.png       L001      100.81                 0.0      22.38
+L001_3.png       L001      100.86                 0.0      22.31
+L002_1.png       L002      106.74                 0.0      15.14
+v1_white: agreement 0.933, kappa 0.864
+v2_plain: agreement 1.000, kappa 1.000
+Plain backgrounds missed by v1: 9, mean brightness 167.6 (vs 226.2 for those caught)
+coder_a  vs coder_b  kappa 0.919
+v2_plain vs coder_a  kappa 0.946
+v2_plain vs coder_b  kappa 0.973
+Price on photo score:            slope 1.45 (se 0.31)
+Adding professional-seller flag: slope 0.45 (se 0.47)
+Correlation of photo score with professional seller: 0.76
+Share of photos whose listing sold within 7 days: 0.517
+Random split by photo:   test accuracy 0.844
+Split by listing:        test accuracy 0.516
+Majority-class baseline in that test set: 0.533

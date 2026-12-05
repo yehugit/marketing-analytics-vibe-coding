@@ -1,0 +1,9 @@
+sequenceDiagram
+  participant Loop as Assistant's loop
+  participant API as Review platform
+  Loop->>API: request page 1
+  API-->>Loop: 50 reviews, next_page = 2
+  Note over Loop,API: pages 2 to 4 the same
+  Loop->>API: request page 5, too soon
+  API-->>Loop: status 429, no reviews, no next_page
+  Note over Loop: empty next_page read as the last page; loop stops at 200 of 1,180

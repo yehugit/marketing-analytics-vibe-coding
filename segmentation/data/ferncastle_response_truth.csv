@@ -1,0 +1,2001 @@
+customer_id,response_segment
+C0001,Deal seeker
+C0002,Occasional
+C0003,Occasional
+C0004,Deal seeker
+C0005,Deal seeker
+C0006,Occasional
+C0007,Occasional
+C0008,Occasional
+C0009,Occasional
+C0010,Deal seeker
+C0011,Full-price loyal
+C0012,Deal seeker
+C0013,Occasional
+C0014,Occasional
+C0015,Deal seeker
+C0016,Occasional
+C0017,Full-price loyal
+C0018,Deal seeker
+C0019,Deal seeker
+C0020,Full-price loyal
+C0021,Deal seeker
+C0022,Occasional
+C0023,Full-price loyal
+C0024,Full-price loyal
+C0025,Occasional
+C0026,Occasional
+C0027,Full-price loyal
+C0028,Full-price loyal
+C0029,Deal seeker
+C0030,Deal seeker
+C0031,Occasional
+C0032,Full-price loyal
+C0033,Deal seeker
+C0034,Full-price loyal
+C0035,Occasional
+C0036,Occasional
+C0037,Occasional
+C0038,Deal seeker
+C0039,Deal seeker
+C0040,Deal seeker
+C0041,Occasional
+C0042,Deal seeker
+C0043,Occasional
+C0044,Deal seeker
+C0045,Deal seeker
+C0046,Full-price loyal
+C0047,Full-price loyal
+C0048,Full-price loyal
+C0049,Deal seeker
+C0050,Full-price loyal
+C0051,Deal seeker
+C0052,Occasional
+C0053,Deal seeker
+C0054,Occasional
+C0055,Full-price loyal
+C0056,Deal seeker
+C0057,Occasional
+C0058,Deal seeker
+C0059,Full-price loyal
+C0060,Occasional
+C0061,Occasional
+C0062,Occasional
+C0063,Full-price loyal
+C0064,Full-price loyal
+C0065,Deal seeker
+C0066,Occasional
+C0067,Full-price loyal
+C0068,Full-price loyal
+C0069,Full-price loyal
+C0070,Deal seeker
+C0071,Full-price loyal
+C0072,Occasional
+C0073,Full-price loyal
+C0074,Deal seeker
+C0075,Occasional
+C0076,Deal seeker
+C0077,Occasional
+C0078,Full-price loyal
+C0079,Occasional
+C0080,Deal seeker
+C0081,Occasional
+C0082,Deal seeker
+C0083,Deal seeker
+C0084,Full-price loyal
+C0085,Occasional
+C0086,Deal seeker
+C0087,Full-price loyal
+C0088,Occasional
+C0089,Occasional
+C0090,Full-price loyal
+C0091,Full-price loyal
+C0092,Full-price loyal
+C0093,Full-price loyal
+C0094,Full-price loyal
+C0095,Full-price loyal
+C0096,Deal seeker
+C0097,Occasional
+C0098,Deal seeker
+C0099,Deal seeker
+C0100,Full-price loyal
+C0101,Full-price loyal
+C0102,Full-price loyal
+C0103,Full-price loyal
+C0104,Full-price loyal
+C0105,Occasional
+C0106,Occasional
+C0107,Full-price loyal
+C0108,Deal seeker
+C0109,Occasional
+C0110,Full-price loyal
+C0111,Full-price loyal
+C0112,Deal seeker
+C0113,Deal seeker
+C0114,Full-price loyal
+C0115,Occasional
+C0116,Occasional
+C0117,Full-price loyal
+C0118,Deal seeker
+C0119,Occasional
+C0120,Deal seeker
+C0121,Full-price loyal
+C0122,Deal seeker
+C0123,Occasional
+C0124,Deal seeker
+C0125,Deal seeker
+C0126,Occasional
+C0127,Occasional
+C0128,Occasional
+C0129,Occasional
+C0130,Full-price loyal
+C0131,Full-price loyal
+C0132,Occasional
+C0133,Deal seeker
+C0134,Occasional
+C0135,Deal seeker
+C0136,Deal seeker
+C0137,Deal seeker
+C0138,Deal seeker
+C0139,Occasional
+C0140,Full-price loyal
+C0141,Full-price loyal
+C0142,Full-price loyal
+C0143,Deal seeker
+C0144,Deal seeker
+C0145,Occasional
+C0146,Full-price loyal
+C0147,Occasional
+C0148,Deal seeker
+C0149,Full-price loyal
+C0150,Occasional
+C0151,Occasional
+C0152,Deal seeker
+C0153,Full-price loyal
+C0154,Occasional
+C0155,Deal seeker
+C0156,Occasional
+C0157,Occasional
+C0158,Deal seeker
+C0159,Deal seeker
+C0160,Occasional
+C0161,Occasional
+C0162,Deal seeker
+C0163,Occasional
+C0164,Occasional
+C0165,Deal seeker
+C0166,Full-price loyal
+C0167,Deal seeker
+C0168,Full-price loyal
+C0169,Full-price loyal
+C0170,Deal seeker
+C0171,Deal seeker
+C0172,Occasional
+C0173,Deal seeker
+C0174,Full-price loyal
+C0175,Occasional
+C0176,Full-price loyal
+C0177,Deal seeker
+C0178,Deal seeker
+C0179,Occasional
+C0180,Deal seeker
+C0181,Deal seeker
+C0182,Deal seeker
+C0183,Deal seeker
+C0184,Occasional
+C0185,Occasional
+C0186,Occasional
+C0187,Occasional
+C0188,Deal seeker
+C0189,Full-price loyal
+C0190,Occasional
+C0191,Full-price loyal
+C0192,Occasional
+C0193,Deal seeker
+C0194,Deal seeker
+C0195,Deal seeker
+C0196,Occasional
+C0197,Occasional
+C0198,Occasional
+C0199,Deal seeker
+C0200,Deal seeker
+C0201,Full-price loyal
+C0202,Full-price loyal
+C0203,Deal seeker
+C0204,Deal seeker
+C0205,Deal seeker
+C0206,Occasional
+C0207,Full-price loyal
+C0208,Deal seeker
+C0209,Full-price loyal
+C0210,Occasional
+C0211,Deal seeker
+C0212,Deal seeker
+C0213,Deal seeker
+C0214,Deal seeker
+C0215,Occasional
+C0216,Deal seeker
+C0217,Deal seeker
+C0218,Full-price loyal
+C0219,Occasional
+C0220,Deal seeker
+C0221,Deal seeker
+C0222,Occasional
+C0223,Occasional
+C0224,Deal seeker
+C0225,Deal seeker
+C0226,Occasional
+C0227,Full-price loyal
+C0228,Full-price loyal
+C0229,Deal seeker
+C0230,Occasional
+C0231,Deal seeker
+C0232,Occasional
+C0233,Deal seeker
+C0234,Deal seeker
+C0235,Occasional
+C0236,Occasional
+C0237,Deal seeker
+C0238,Occasional
+C0239,Deal seeker
+C0240,Occasional
+C0241,Deal seeker
+C0242,Deal seeker
+C0243,Occasional
+C0244,Deal seeker
+C0245,Occasional
+C0246,Deal seeker
+C0247,Deal seeker
+C0248,Occasional
+C0249,Deal seeker
+C0250,Occasional
+C0251,Full-price loyal
+C0252,Full-price loyal
+C0253,Deal seeker
+C0254,Deal seeker
+C0255,Full-price loyal
+C0256,Deal seeker
+C0257,Deal seeker
+C0258,Full-price loyal
+C0259,Occasional
+C0260,Occasional
+C0261,Occasional
+C0262,Deal seeker
+C0263,Full-price loyal
+C0264,Occasional
+C0265,Deal seeker
+C0266,Occasional
+C0267,Deal seeker
+C0268,Deal seeker
+C0269,Deal seeker
+C0270,Deal seeker
+C0271,Occasional
+C0272,Occasional
+C0273,Deal seeker
+C0274,Full-price loyal
+C0275,Deal seeker
+C0276,Deal seeker
+C0277,Deal seeker
+C0278,Deal seeker
+C0279,Occasional
+C0280,Full-price loyal
+C0281,Occasional
+C0282,Deal seeker
+C0283,Occasional
+C0284,Occasional
+C0285,Occasional
+C0286,Deal seeker
+C0287,Deal seeker
+C0288,Deal seeker
+C0289,Occasional
+C0290,Full-price loyal
+C0291,Occasional
+C0292,Occasional
+C0293,Deal seeker
+C0294,Occasional
+C0295,Deal seeker
+C0296,Full-price loyal
+C0297,Full-price loyal
+C0298,Occasional
+C0299,Full-price loyal
+C0300,Occasional
+C0301,Deal seeker
+C0302,Deal seeker
+C0303,Full-price loyal
+C0304,Deal seeker
+C0305,Occasional
+C0306,Deal seeker
+C0307,Deal seeker
+C0308,Deal seeker
+C0309,Deal seeker
+C0310,Occasional
+C0311,Deal seeker
+C0312,Full-price loyal
+C0313,Full-price loyal
+C0314,Deal seeker
+C0315,Occasional
+C0316,Occasional
+C0317,Full-price loyal
+C0318,Occasional
+C0319,Occasional
+C0320,Occasional
+C0321,Deal seeker
+C0322,Occasional
+C0323,Occasional
+C0324,Occasional
+C0325,Full-price loyal
+C0326,Deal seeker
+C0327,Occasional
+C0328,Occasional
+C0329,Deal seeker
+C0330,Deal seeker
+C0331,Occasional
+C0332,Deal seeker
+C0333,Deal seeker
+C0334,Deal seeker
+C0335,Deal seeker
+C0336,Full-price loyal
+C0337,Occasional
+C0338,Occasional
+C0339,Occasional
+C0340,Full-price loyal
+C0341,Full-price loyal
+C0342,Occasional
+C0343,Full-price loyal
+C0344,Deal seeker
+C0345,Deal seeker
+C0346,Occasional
+C0347,Deal seeker
+C0348,Full-price loyal
+C0349,Occasional
+C0350,Deal seeker
+C0351,Occasional
+C0352,Occasional
+C0353,Occasional
+C0354,Deal seeker
+C0355,Deal seeker
+C0356,Deal seeker
+C0357,Full-price loyal
+C0358,Occasional
+C0359,Full-price loyal
+C0360,Occasional
+C0361,Full-price loyal
+C0362,Occasional
+C0363,Full-price loyal
+C0364,Full-price loyal
+C0365,Deal seeker
+C0366,Full-price loyal
+C0367,Full-price loyal
+C0368,Full-price loyal
+C0369,Occasional
+C0370,Deal seeker
+C0371,Occasional
+C0372,Occasional
+C0373,Full-price loyal
+C0374,Full-price loyal
+C0375,Deal seeker
+C0376,Occasional
+C0377,Deal seeker
+C0378,Deal seeker
+C0379,Full-price loyal
+C0380,Deal seeker
+C0381,Deal seeker
+C0382,Deal seeker
+C0383,Full-price loyal
+C0384,Occasional
+C0385,Full-price loyal
+C0386,Occasional
+C0387,Full-price loyal
+C0388,Occasional
+C0389,Occasional
+C0390,Occasional
+C0391,Full-price loyal
+C0392,Deal seeker
+C0393,Occasional
+C0394,Occasional
+C0395,Deal seeker
+C0396,Full-price loyal
+C0397,Occasional
+C0398,Deal seeker
+C0399,Occasional
+C0400,Deal seeker
+C0401,Full-price loyal
+C0402,Occasional
+C0403,Full-price loyal
+C0404,Full-price loyal
+C0405,Full-price loyal
+C0406,Deal seeker
+C0407,Deal seeker
+C0408,Occasional
+C0409,Full-price loyal
+C0410,Occasional
+C0411,Occasional
+C0412,Deal seeker
+C0413,Deal seeker
+C0414,Deal seeker
+C0415,Deal seeker
+C0416,Occasional
+C0417,Deal seeker
+C0418,Deal seeker
+C0419,Occasional
+C0420,Deal seeker
+C0421,Occasional
+C0422,Deal seeker
+C0423,Full-price loyal
+C0424,Occasional
+C0425,Deal seeker
+C0426,Full-price loyal
+C0427,Full-price loyal
+C0428,Deal seeker
+C0429,Occasional
+C0430,Deal seeker
+C0431,Full-price loyal
+C0432,Occasional
+C0433,Deal seeker
+C0434,Deal seeker
+C0435,Occasional
+C0436,Deal seeker
+C0437,Deal seeker
+C0438,Deal seeker
+C0439,Deal seeker
+C0440,Full-price loyal
+C0441,Occasional
+C0442,Deal seeker
+C0443,Deal seeker
+C0444,Full-price loyal
+C0445,Deal seeker
+C0446,Occasional
+C0447,Full-price loyal
+C0448,Occasional
+C0449,Occasional
+C0450,Deal seeker
+C0451,Occasional
+C0452,Deal seeker
+C0453,Occasional
+C0454,Occasional
+C0455,Full-price loyal
+C0456,Full-price loyal
+C0457,Deal seeker
+C0458,Deal seeker
+C0459,Deal seeker
+C0460,Deal seeker
+C0461,Full-price loyal
+C0462,Full-price loyal
+C0463,Full-price loyal
+C0464,Full-price loyal
+C0465,Occasional
+C0466,Full-price loyal
+C0467,Occasional
+C0468,Full-price loyal
+C0469,Occasional
+C0470,Deal seeker
+C0471,Deal seeker
+C0472,Full-price loyal
+C0473,Deal seeker
+C0474,Full-price loyal
+C0475,Deal seeker
+C0476,Full-price loyal
+C0477,Full-price loyal
+C0478,Occasional
+C0479,Deal seeker
+C0480,Occasional
+C0481,Full-price loyal
+C0482,Full-price loyal
+C0483,Occasional
+C0484,Full-price loyal
+C0485,Deal seeker
+C0486,Deal seeker
+C0487,Full-price loyal
+C0488,Deal seeker
+C0489,Occasional
+C0490,Deal seeker
+C0491,Full-price loyal
+C0492,Deal seeker
+C0493,Deal seeker
+C0494,Occasional
+C0495,Full-price loyal
+C0496,Full-price loyal
+C0497,Deal seeker
+C0498,Full-price loyal
+C0499,Occasional
+C0500,Occasional
+C0501,Full-price loyal
+C0502,Deal seeker
+C0503,Occasional
+C0504,Deal seeker
+C0505,Deal seeker
+C0506,Deal seeker
+C0507,Deal seeker
+C0508,Occasional
+C0509,Occasional
+C0510,Occasional
+C0511,Deal seeker
+C0512,Deal seeker
+C0513,Deal seeker
+C0514,Occasional
+C0515,Deal seeker
+C0516,Occasional
+C0517,Occasional
+C0518,Occasional
+C0519,Full-price loyal
+C0520,Full-price loyal
+C0521,Deal seeker
+C0522,Occasional
+C0523,Full-price loyal
+C0524,Deal seeker
+C0525,Occasional
+C0526,Full-price loyal
+C0527,Deal seeker
+C0528,Deal seeker
+C0529,Full-price loyal
+C0530,Deal seeker
+C0531,Occasional
+C0532,Full-price loyal
+C0533,Full-price loyal
+C0534,Occasional
+C0535,Full-price loyal
+C0536,Occasional
+C0537,Full-price loyal
+C0538,Occasional
+C0539,Full-price loyal
+C0540,Deal seeker
+C0541,Deal seeker
+C0542,Occasional
+C0543,Full-price loyal
+C0544,Deal seeker
+C0545,Full-price loyal
+C0546,Deal seeker
+C0547,Full-price loyal
+C0548,Occasional
+C0549,Deal seeker
+C0550,Occasional
+C0551,Deal seeker
+C0552,Full-price loyal
+C0553,Deal seeker
+C0554,Deal seeker
+C0555,Deal seeker
+C0556,Occasional
+C0557,Occasional
+C0558,Full-price loyal
+C0559,Deal seeker
+C0560,Deal seeker
+C0561,Deal seeker
+C0562,Occasional
+C0563,Occasional
+C0564,Deal seeker
+C0565,Occasional
+C0566,Occasional
+C0567,Deal seeker
+C0568,Deal seeker
+C0569,Deal seeker
+C0570,Occasional
+C0571,Occasional
+C0572,Full-price loyal
+C0573,Full-price loyal
+C0574,Deal seeker
+C0575,Deal seeker
+C0576,Deal seeker
+C0577,Occasional
+C0578,Occasional
+C0579,Occasional
+C0580,Deal seeker
+C0581,Full-price loyal
+C0582,Occasional
+C0583,Full-price loyal
+C0584,Deal seeker
+C0585,Occasional
+C0586,Occasional
+C0587,Deal seeker
+C0588,Full-price loyal
+C0589,Full-price loyal
+C0590,Deal seeker
+C0591,Occasional
+C0592,Occasional
+C0593,Deal seeker
+C0594,Deal seeker
+C0595,Full-price loyal
+C0596,Deal seeker
+C0597,Occasional
+C0598,Deal seeker
+C0599,Full-price loyal
+C0600,Full-price loyal
+C0601,Deal seeker
+C0602,Occasional
+C0603,Occasional
+C0604,Deal seeker
+C0605,Occasional
+C0606,Deal seeker
+C0607,Deal seeker
+C0608,Occasional
+C0609,Occasional
+C0610,Occasional
+C0611,Full-price loyal
+C0612,Deal seeker
+C0613,Full-price loyal
+C0614,Deal seeker
+C0615,Full-price loyal
+C0616,Occasional
+C0617,Occasional
+C0618,Deal seeker
+C0619,Occasional
+C0620,Occasional
+C0621,Occasional
+C0622,Deal seeker
+C0623,Occasional
+C0624,Deal seeker
+C0625,Full-price loyal
+C0626,Deal seeker
+C0627,Occasional
+C0628,Full-price loyal
+C0629,Deal seeker
+C0630,Deal seeker
+C0631,Occasional
+C0632,Occasional
+C0633,Deal seeker
+C0634,Deal seeker
+C0635,Deal seeker
+C0636,Deal seeker
+C0637,Occasional
+C0638,Full-price loyal
+C0639,Deal seeker
+C0640,Full-price loyal
+C0641,Deal seeker
+C0642,Full-price loyal
+C0643,Occasional
+C0644,Full-price loyal
+C0645,Deal seeker
+C0646,Occasional
+C0647,Deal seeker
+C0648,Occasional
+C0649,Full-price loyal
+C0650,Deal seeker
+C0651,Occasional
+C0652,Deal seeker
+C0653,Full-price loyal
+C0654,Deal seeker
+C0655,Occasional
+C0656,Full-price loyal
+C0657,Full-price loyal
+C0658,Occasional
+C0659,Deal seeker
+C0660,Deal seeker
+C0661,Deal seeker
+C0662,Deal seeker
+C0663,Deal seeker
+C0664,Full-price loyal
+C0665,Occasional
+C0666,Deal seeker
+C0667,Deal seeker
+C0668,Occasional
+C0669,Full-price loyal
+C0670,Occasional
+C0671,Full-price loyal
+C0672,Full-price loyal
+C0673,Deal seeker
+C0674,Full-price loyal
+C0675,Full-price loyal
+C0676,Occasional
+C0677,Full-price loyal
+C0678,Full-price loyal
+C0679,Deal seeker
+C0680,Deal seeker
+C0681,Occasional
+C0682,Full-price loyal
+C0683,Full-price loyal
+C0684,Deal seeker
+C0685,Occasional
+C0686,Occasional
+C0687,Occasional
+C0688,Occasional
+C0689,Deal seeker
+C0690,Deal seeker
+C0691,Occasional
+C0692,Occasional
+C0693,Deal seeker
+C0694,Occasional
+C0695,Full-price loyal
+C0696,Full-price loyal
+C0697,Deal seeker
+C0698,Deal seeker
+C0699,Full-price loyal
+C0700,Occasional
+C0701,Occasional
+C0702,Deal seeker
+C0703,Occasional
+C0704,Deal seeker
+C0705,Full-price loyal
+C0706,Occasional
+C0707,Full-price loyal
+C0708,Full-price loyal
+C0709,Deal seeker
+C0710,Occasional
+C0711,Occasional
+C0712,Deal seeker
+C0713,Deal seeker
+C0714,Deal seeker
+C0715,Deal seeker
+C0716,Full-price loyal
+C0717,Full-price loyal
+C0718,Full-price loyal
+C0719,Deal seeker
+C0720,Full-price loyal
+C0721,Full-price loyal
+C0722,Full-price loyal
+C0723,Full-price loyal
+C0724,Occasional
+C0725,Occasional
+C0726,Occasional
+C0727,Deal seeker
+C0728,Deal seeker
+C0729,Deal seeker
+C0730,Deal seeker
+C0731,Deal seeker
+C0732,Occasional
+C0733,Deal seeker
+C0734,Occasional
+C0735,Full-price loyal
+C0736,Full-price loyal
+C0737,Deal seeker
+C0738,Deal seeker
+C0739,Deal seeker
+C0740,Deal seeker
+C0741,Deal seeker
+C0742,Occasional
+C0743,Full-price loyal
+C0744,Deal seeker
+C0745,Deal seeker
+C0746,Deal seeker
+C0747,Full-price loyal
+C0748,Occasional
+C0749,Occasional
+C0750,Full-price loyal
+C0751,Deal seeker
+C0752,Full-price loyal
+C0753,Full-price loyal
+C0754,Occasional
+C0755,Occasional
+C0756,Deal seeker
+C0757,Occasional
+C0758,Deal seeker
+C0759,Full-price loyal
+C0760,Full-price loyal
+C0761,Occasional
+C0762,Deal seeker
+C0763,Deal seeker
+C0764,Occasional
+C0765,Deal seeker
+C0766,Full-price loyal
+C0767,Deal seeker
+C0768,Deal seeker
+C0769,Occasional
+C0770,Deal seeker
+C0771,Occasional
+C0772,Deal seeker
+C0773,Occasional
+C0774,Full-price loyal
+C0775,Full-price loyal
+C0776,Deal seeker
+C0777,Deal seeker
+C0778,Occasional
+C0779,Deal seeker
+C0780,Deal seeker
+C0781,Full-price loyal
+C0782,Deal seeker
+C0783,Occasional
+C0784,Full-price loyal
+C0785,Occasional
+C0786,Full-price loyal
+C0787,Deal seeker
+C0788,Occasional
+C0789,Full-price loyal
+C0790,Full-price loyal
+C0791,Full-price loyal
+C0792,Deal seeker
+C0793,Occasional
+C0794,Full-price loyal
+C0795,Deal seeker
+C0796,Deal seeker
+C0797,Occasional
+C0798,Deal seeker
+C0799,Occasional
+C0800,Deal seeker
+C0801,Deal seeker
+C0802,Deal seeker
+C0803,Full-price loyal
+C0804,Occasional
+C0805,Deal seeker
+C0806,Occasional
+C0807,Occasional
+C0808,Deal seeker
+C0809,Occasional
+C0810,Deal seeker
+C0811,Occasional
+C0812,Occasional
+C0813,Full-price loyal
+C0814,Deal seeker
+C0815,Occasional
+C0816,Deal seeker
+C0817,Occasional
+C0818,Deal seeker
+C0819,Deal seeker
+C0820,Full-price loyal
+C0821,Deal seeker
+C0822,Full-price loyal
+C0823,Full-price loyal
+C0824,Occasional
+C0825,Deal seeker
+C0826,Occasional
+C0827,Deal seeker
+C0828,Full-price loyal
+C0829,Full-price loyal
+C0830,Full-price loyal
+C0831,Full-price loyal
+C0832,Deal seeker
+C0833,Occasional
+C0834,Deal seeker
+C0835,Full-price loyal
+C0836,Deal seeker
+C0837,Deal seeker
+C0838,Occasional
+C0839,Occasional
+C0840,Occasional
+C0841,Deal seeker
+C0842,Full-price loyal
+C0843,Occasional
+C0844,Full-price loyal
+C0845,Occasional
+C0846,Occasional
+C0847,Deal seeker
+C0848,Deal seeker
+C0849,Full-price loyal
+C0850,Deal seeker
+C0851,Deal seeker
+C0852,Occasional
+C0853,Full-price loyal
+C0854,Occasional
+C0855,Full-price loyal
+C0856,Deal seeker
+C0857,Deal seeker
+C0858,Occasional
+C0859,Occasional
+C0860,Occasional
+C0861,Deal seeker
+C0862,Deal seeker
+C0863,Deal seeker
+C0864,Deal seeker
+C0865,Occasional
+C0866,Deal seeker
+C0867,Full-price loyal
+C0868,Deal seeker
+C0869,Full-price loyal
+C0870,Deal seeker
+C0871,Occasional
+C0872,Deal seeker
+C0873,Occasional
+C0874,Occasional
+C0875,Occasional
+C0876,Full-price loyal
+C0877,Deal seeker
+C0878,Deal seeker
+C0879,Occasional
+C0880,Deal seeker
+C0881,Occasional
+C0882,Occasional
+C0883,Full-price loyal
+C0884,Deal seeker
+C0885,Occasional
+C0886,Deal seeker
+C0887,Occasional
+C0888,Deal seeker
+C0889,Full-price loyal
+C0890,Full-price loyal
+C0891,Deal seeker
+C0892,Deal seeker
+C0893,Deal seeker
+C0894,Full-price loyal
+C0895,Full-price loyal
+C0896,Occasional
+C0897,Deal seeker
+C0898,Deal seeker
+C0899,Deal seeker
+C0900,Deal seeker
+C0901,Deal seeker
+C0902,Full-price loyal
+C0903,Full-price loyal
+C0904,Full-price loyal
+C0905,Occasional
+C0906,Deal seeker
+C0907,Deal seeker
+C0908,Deal seeker
+C0909,Deal seeker
+C0910,Full-price loyal
+C0911,Full-price loyal
+C0912,Deal seeker
+C0913,Deal seeker
+C0914,Deal seeker
+C0915,Occasional
+C0916,Full-price loyal
+C0917,Full-price loyal
+C0918,Deal seeker
+C0919,Deal seeker
+C0920,Deal seeker
+C0921,Occasional
+C0922,Deal seeker
+C0923,Deal seeker
+C0924,Occasional
+C0925,Deal seeker
+C0926,Full-price loyal
+C0927,Deal seeker
+C0928,Deal seeker
+C0929,Deal seeker
+C0930,Occasional
+C0931,Full-price loyal
+C0932,Full-price loyal
+C0933,Deal seeker
+C0934,Occasional
+C0935,Deal seeker
+C0936,Full-price loyal
+C0937,Deal seeker
+C0938,Full-price loyal
+C0939,Full-price loyal
+C0940,Deal seeker
+C0941,Full-price loyal
+C0942,Full-price loyal
+C0943,Occasional
+C0944,Deal seeker
+C0945,Deal seeker
+C0946,Deal seeker
+C0947,Occasional
+C0948,Occasional
+C0949,Deal seeker
+C0950,Occasional
+C0951,Occasional
+C0952,Deal seeker
+C0953,Deal seeker
+C0954,Deal seeker
+C0955,Deal seeker
+C0956,Deal seeker
+C0957,Full-price loyal
+C0958,Occasional
+C0959,Deal seeker
+C0960,Occasional
+C0961,Full-price loyal
+C0962,Full-price loyal
+C0963,Deal seeker
+C0964,Occasional
+C0965,Deal seeker
+C0966,Occasional
+C0967,Deal seeker
+C0968,Full-price loyal
+C0969,Deal seeker
+C0970,Occasional
+C0971,Deal seeker
+C0972,Full-price loyal
+C0973,Full-price loyal
+C0974,Full-price loyal
+C0975,Occasional
+C0976,Full-price loyal
+C0977,Deal seeker
+C0978,Full-price loyal
+C0979,Deal seeker
+C0980,Full-price loyal
+C0981,Occasional
+C0982,Occasional
+C0983,Full-price loyal
+C0984,Occasional
+C0985,Full-price loyal
+C0986,Deal seeker
+C0987,Deal seeker
+C0988,Deal seeker
+C0989,Deal seeker
+C0990,Full-price loyal
+C0991,Deal seeker
+C0992,Occasional
+C0993,Deal seeker
+C0994,Deal seeker
+C0995,Deal seeker
+C0996,Deal seeker
+C0997,Deal seeker
+C0998,Deal seeker
+C0999,Deal seeker
+C1000,Full-price loyal
+C1001,Deal seeker
+C1002,Full-price loyal
+C1003,Full-price loyal
+C1004,Full-price loyal
+C1005,Deal seeker
+C1006,Full-price loyal
+C1007,Occasional
+C1008,Full-price loyal
+C1009,Occasional
+C1010,Deal seeker
+C1011,Occasional
+C1012,Occasional
+C1013,Deal seeker
+C1014,Full-price loyal
+C1015,Deal seeker
+C1016,Full-price loyal
+C1017,Full-price loyal
+C1018,Occasional
+C1019,Occasional
+C1020,Occasional
+C1021,Occasional
+C1022,Deal seeker
+C1023,Deal seeker
+C1024,Deal seeker
+C1025,Full-price loyal
+C1026,Full-price loyal
+C1027,Occasional
+C1028,Full-price loyal
+C1029,Deal seeker
+C1030,Occasional
+C1031,Occasional
+C1032,Occasional
+C1033,Full-price loyal
+C1034,Occasional
+C1035,Occasional
+C1036,Full-price loyal
+C1037,Occasional
+C1038,Occasional
+C1039,Occasional
+C1040,Occasional
+C1041,Occasional
+C1042,Full-price loyal
+C1043,Deal seeker
+C1044,Deal seeker
+C1045,Full-price loyal
+C1046,Deal seeker
+C1047,Occasional
+C1048,Occasional
+C1049,Occasional
+C1050,Deal seeker
+C1051,Deal seeker
+C1052,Deal seeker
+C1053,Deal seeker
+C1054,Occasional
+C1055,Full-price loyal
+C1056,Occasional
+C1057,Occasional
+C1058,Full-price loyal
+C1059,Occasional
+C1060,Full-price loyal
+C1061,Full-price loyal
+C1062,Deal seeker
+C1063,Full-price loyal
+C1064,Deal seeker
+C1065,Full-price loyal
+C1066,Occasional
+C1067,Deal seeker
+C1068,Full-price loyal
+C1069,Occasional
+C1070,Full-price loyal
+C1071,Deal seeker
+C1072,Deal seeker
+C1073,Occasional
+C1074,Deal seeker
+C1075,Deal seeker
+C1076,Occasional
+C1077,Deal seeker
+C1078,Deal seeker
+C1079,Deal seeker
+C1080,Occasional
+C1081,Deal seeker
+C1082,Occasional
+C1083,Full-price loyal
+C1084,Occasional
+C1085,Occasional
+C1086,Full-price loyal
+C1087,Full-price loyal
+C1088,Deal seeker
+C1089,Occasional
+C1090,Deal seeker
+C1091,Full-price loyal
+C1092,Full-price loyal
+C1093,Deal seeker
+C1094,Deal seeker
+C1095,Deal seeker
+C1096,Deal seeker
+C1097,Deal seeker
+C1098,Full-price loyal
+C1099,Deal seeker
+C1100,Deal seeker
+C1101,Deal seeker
+C1102,Full-price loyal
+C1103,Occasional
+C1104,Full-price loyal
+C1105,Deal seeker
+C1106,Deal seeker
+C1107,Full-price loyal
+C1108,Occasional
+C1109,Deal seeker
+C1110,Deal seeker
+C1111,Full-price loyal
+C1112,Deal seeker
+C1113,Deal seeker
+C1114,Full-price loyal
+C1115,Full-price loyal
+C1116,Full-price loyal
+C1117,Occasional
+C1118,Occasional
+C1119,Full-price loyal
+C1120,Deal seeker
+C1121,Full-price loyal
+C1122,Occasional
+C1123,Full-price loyal
+C1124,Full-price loyal
+C1125,Occasional
+C1126,Occasional
+C1127,Deal seeker
+C1128,Occasional
+C1129,Full-price loyal
+C1130,Full-price loyal
+C1131,Occasional
+C1132,Deal seeker
+C1133,Deal seeker
+C1134,Full-price loyal
+C1135,Deal seeker
+C1136,Deal seeker
+C1137,Occasional
+C1138,Occasional
+C1139,Deal seeker
+C1140,Full-price loyal
+C1141,Deal seeker
+C1142,Occasional
+C1143,Occasional
+C1144,Deal seeker
+C1145,Deal seeker
+C1146,Full-price loyal
+C1147,Deal seeker
+C1148,Occasional
+C1149,Deal seeker
+C1150,Full-price loyal
+C1151,Full-price loyal
+C1152,Occasional
+C1153,Deal seeker
+C1154,Deal seeker
+C1155,Occasional
+C1156,Occasional
+C1157,Occasional
+C1158,Deal seeker
+C1159,Deal seeker
+C1160,Deal seeker
+C1161,Occasional
+C1162,Full-price loyal
+C1163,Full-price loyal
+C1164,Deal seeker
+C1165,Deal seeker
+C1166,Deal seeker
+C1167,Occasional
+C1168,Full-price loyal
+C1169,Deal seeker
+C1170,Full-price loyal
+C1171,Occasional
+C1172,Full-price loyal
+C1173,Occasional
+C1174,Full-price loyal
+C1175,Occasional
+C1176,Deal seeker
+C1177,Deal seeker
+C1178,Occasional
+C1179,Deal seeker
+C1180,Full-price loyal
+C1181,Occasional
+C1182,Occasional
+C1183,Occasional
+C1184,Occasional
+C1185,Occasional
+C1186,Occasional
+C1187,Deal seeker
+C1188,Full-price loyal
+C1189,Full-price loyal
+C1190,Full-price loyal
+C1191,Occasional
+C1192,Deal seeker
+C1193,Full-price loyal
+C1194,Occasional
+C1195,Deal seeker
+C1196,Occasional
+C1197,Occasional
+C1198,Full-price loyal
+C1199,Full-price loyal
+C1200,Deal seeker
+C1201,Deal seeker
+C1202,Occasional
+C1203,Full-price loyal
+C1204,Deal seeker
+C1205,Full-price loyal
+C1206,Deal seeker
+C1207,Deal seeker
+C1208,Deal seeker
+C1209,Occasional
+C1210,Deal seeker
+C1211,Occasional
+C1212,Full-price loyal
+C1213,Full-price loyal
+C1214,Full-price loyal
+C1215,Full-price loyal
+C1216,Full-price loyal
+C1217,Occasional
+C1218,Occasional
+C1219,Deal seeker
+C1220,Deal seeker
+C1221,Deal seeker
+C1222,Deal seeker
+C1223,Full-price loyal
+C1224,Full-price loyal
+C1225,Occasional
+C1226,Deal seeker
+C1227,Occasional
+C1228,Deal seeker
+C1229,Deal seeker
+C1230,Full-price loyal
+C1231,Deal seeker
+C1232,Occasional
+C1233,Deal seeker
+C1234,Deal seeker
+C1235,Occasional
+C1236,Deal seeker
+C1237,Deal seeker
+C1238,Deal seeker
+C1239,Deal seeker
+C1240,Occasional
+C1241,Full-price loyal
+C1242,Deal seeker
+C1243,Occasional
+C1244,Deal seeker
+C1245,Deal seeker
+C1246,Deal seeker
+C1247,Deal seeker
+C1248,Occasional
+C1249,Occasional
+C1250,Occasional
+C1251,Full-price loyal
+C1252,Occasional
+C1253,Occasional
+C1254,Deal seeker
+C1255,Deal seeker
+C1256,Occasional
+C1257,Deal seeker
+C1258,Full-price loyal
+C1259,Deal seeker
+C1260,Occasional
+C1261,Deal seeker
+C1262,Full-price loyal
+C1263,Deal seeker
+C1264,Deal seeker
+C1265,Deal seeker
+C1266,Deal seeker
+C1267,Occasional
+C1268,Full-price loyal
+C1269,Deal seeker
+C1270,Deal seeker
+C1271,Deal seeker
+C1272,Full-price loyal
+C1273,Full-price loyal
+C1274,Deal seeker
+C1275,Deal seeker
+C1276,Deal seeker
+C1277,Occasional
+C1278,Deal seeker
+C1279,Deal seeker
+C1280,Deal seeker
+C1281,Deal seeker
+C1282,Full-price loyal
+C1283,Deal seeker
+C1284,Occasional
+C1285,Occasional
+C1286,Occasional
+C1287,Deal seeker
+C1288,Full-price loyal
+C1289,Deal seeker
+C1290,Full-price loyal
+C1291,Deal seeker
+C1292,Deal seeker
+C1293,Occasional
+C1294,Deal seeker
+C1295,Deal seeker
+C1296,Full-price loyal
+C1297,Full-price loyal
+C1298,Occasional
+C1299,Full-price loyal
+C1300,Full-price loyal
+C1301,Deal seeker
+C1302,Deal seeker
+C1303,Full-price loyal
+C1304,Deal seeker
+C1305,Deal seeker
+C1306,Deal seeker
+C1307,Deal seeker
+C1308,Occasional
+C1309,Occasional
+C1310,Occasional
+C1311,Occasional
+C1312,Full-price loyal
+C1313,Deal seeker
+C1314,Occasional
+C1315,Occasional
+C1316,Occasional
+C1317,Full-price loyal
+C1318,Deal seeker
+C1319,Full-price loyal
+C1320,Full-price loyal
+C1321,Deal seeker
+C1322,Deal seeker
+C1323,Occasional
+C1324,Deal seeker
+C1325,Full-price loyal
+C1326,Occasional
+C1327,Full-price loyal
+C1328,Occasional
+C1329,Full-price loyal
+C1330,Occasional
+C1331,Occasional
+C1332,Full-price loyal
+C1333,Full-price loyal
+C1334,Deal seeker
+C1335,Occasional
+C1336,Full-price loyal
+C1337,Deal seeker
+C1338,Occasional
+C1339,Full-price loyal
+C1340,Deal seeker
+C1341,Deal seeker
+C1342,Deal seeker
+C1343,Full-price loyal
+C1344,Occasional
+C1345,Deal seeker
+C1346,Occasional
+C1347,Deal seeker
+C1348,Occasional
+C1349,Occasional
+C1350,Occasional
+C1351,Occasional
+C1352,Occasional
+C1353,Full-price loyal
+C1354,Full-price loyal
+C1355,Full-price loyal
+C1356,Occasional
+C1357,Occasional
+C1358,Occasional
+C1359,Occasional
+C1360,Occasional
+C1361,Occasional
+C1362,Full-price loyal
+C1363,Deal seeker
+C1364,Deal seeker
+C1365,Deal seeker
+C1366,Deal seeker
+C1367,Deal seeker
+C1368,Deal seeker
+C1369,Full-price loyal
+C1370,Deal seeker
+C1371,Full-price loyal
+C1372,Occasional
+C1373,Full-price loyal
+C1374,Deal seeker
+C1375,Deal seeker
+C1376,Deal seeker
+C1377,Deal seeker
+C1378,Occasional
+C1379,Deal seeker
+C1380,Full-price loyal
+C1381,Occasional
+C1382,Full-price loyal
+C1383,Deal seeker
+C1384,Deal seeker
+C1385,Deal seeker
+C1386,Occasional
+C1387,Occasional
+C1388,Occasional
+C1389,Full-price loyal
+C1390,Deal seeker
+C1391,Full-price loyal
+C1392,Occasional
+C1393,Deal seeker
+C1394,Deal seeker
+C1395,Occasional
+C1396,Deal seeker
+C1397,Occasional
+C1398,Full-price loyal
+C1399,Deal seeker
+C1400,Deal seeker
+C1401,Deal seeker
+C1402,Full-price loyal
+C1403,Deal seeker
+C1404,Full-price loyal
+C1405,Full-price loyal
+C1406,Occasional
+C1407,Full-price loyal
+C1408,Full-price loyal
+C1409,Deal seeker
+C1410,Deal seeker
+C1411,Deal seeker
+C1412,Deal seeker
+C1413,Deal seeker
+C1414,Deal seeker
+C1415,Occasional
+C1416,Full-price loyal
+C1417,Full-price loyal
+C1418,Occasional
+C1419,Deal seeker
+C1420,Full-price loyal
+C1421,Deal seeker
+C1422,Occasional
+C1423,Deal seeker
+C1424,Full-price loyal
+C1425,Occasional
+C1426,Deal seeker
+C1427,Deal seeker
+C1428,Occasional
+C1429,Full-price loyal
+C1430,Full-price loyal
+C1431,Occasional
+C1432,Full-price loyal
+C1433,Occasional
+C1434,Full-price loyal
+C1435,Deal seeker
+C1436,Deal seeker
+C1437,Occasional
+C1438,Full-price loyal
+C1439,Full-price loyal
+C1440,Deal seeker
+C1441,Deal seeker
+C1442,Full-price loyal
+C1443,Deal seeker
+C1444,Deal seeker
+C1445,Deal seeker
+C1446,Deal seeker
+C1447,Occasional
+C1448,Full-price loyal
+C1449,Deal seeker
+C1450,Full-price loyal
+C1451,Occasional
+C1452,Occasional
+C1453,Deal seeker
+C1454,Full-price loyal
+C1455,Deal seeker
+C1456,Occasional
+C1457,Full-price loyal
+C1458,Occasional
+C1459,Deal seeker
+C1460,Occasional
+C1461,Deal seeker
+C1462,Full-price loyal
+C1463,Occasional
+C1464,Occasional
+C1465,Deal seeker
+C1466,Deal seeker
+C1467,Full-price loyal
+C1468,Occasional
+C1469,Occasional
+C1470,Occasional
+C1471,Full-price loyal
+C1472,Deal seeker
+C1473,Deal seeker
+C1474,Occasional
+C1475,Deal seeker
+C1476,Deal seeker
+C1477,Full-price loyal
+C1478,Full-price loyal
+C1479,Deal seeker
+C1480,Deal seeker
+C1481,Occasional
+C1482,Deal seeker
+C1483,Full-price loyal
+C1484,Occasional
+C1485,Deal seeker
+C1486,Deal seeker
+C1487,Deal seeker
+C1488,Deal seeker
+C1489,Occasional
+C1490,Full-price loyal
+C1491,Full-price loyal
+C1492,Full-price loyal
+C1493,Deal seeker
+C1494,Occasional
+C1495,Full-price loyal
+C1496,Deal seeker
+C1497,Deal seeker
+C1498,Full-price loyal
+C1499,Full-price loyal
+C1500,Occasional
+C1501,Full-price loyal
+C1502,Occasional
+C1503,Occasional
+C1504,Occasional
+C1505,Full-price loyal
+C1506,Full-price loyal
+C1507,Full-price loyal
+C1508,Occasional
+C1509,Full-price loyal
+C1510,Deal seeker
+C1511,Deal seeker
+C1512,Occasional
+C1513,Full-price loyal
+C1514,Occasional
+C1515,Occasional
+C1516,Full-price loyal
+C1517,Deal seeker
+C1518,Occasional
+C1519,Occasional
+C1520,Occasional
+C1521,Full-price loyal
+C1522,Occasional
+C1523,Full-price loyal
+C1524,Deal seeker
+C1525,Deal seeker
+C1526,Occasional
+C1527,Deal seeker
+C1528,Full-price loyal
+C1529,Occasional
+C1530,Deal seeker
+C1531,Occasional
+C1532,Occasional
+C1533,Full-price loyal
+C1534,Occasional
+C1535,Occasional
+C1536,Occasional
+C1537,Occasional
+C1538,Full-price loyal
+C1539,Full-price loyal
+C1540,Deal seeker
+C1541,Deal seeker
+C1542,Occasional
+C1543,Occasional
+C1544,Occasional
+C1545,Full-price loyal
+C1546,Deal seeker
+C1547,Deal seeker
+C1548,Deal seeker
+C1549,Deal seeker
+C1550,Full-price loyal
+C1551,Occasional
+C1552,Occasional
+C1553,Full-price loyal
+C1554,Occasional
+C1555,Full-price loyal
+C1556,Full-price loyal
+C1557,Full-price loyal
+C1558,Occasional
+C1559,Deal seeker
+C1560,Occasional
+C1561,Full-price loyal
+C1562,Occasional
+C1563,Deal seeker
+C1564,Deal seeker
+C1565,Occasional
+C1566,Deal seeker
+C1567,Occasional
+C1568,Full-price loyal
+C1569,Full-price loyal
+C1570,Deal seeker
+C1571,Full-price loyal
+C1572,Full-price loyal
+C1573,Occasional
+C1574,Occasional
+C1575,Full-price loyal
+C1576,Full-price loyal
+C1577,Full-price loyal
+C1578,Full-price loyal
+C1579,Deal seeker
+C1580,Occasional
+C1581,Occasional
+C1582,Deal seeker
+C1583,Deal seeker
+C1584,Full-price loyal
+C1585,Deal seeker
+C1586,Full-price loyal
+C1587,Deal seeker
+C1588,Occasional
+C1589,Deal seeker
+C1590,Deal seeker
+C1591,Occasional
+C1592,Deal seeker
+C1593,Deal seeker
+C1594,Occasional
+C1595,Occasional
+C1596,Deal seeker
+C1597,Deal seeker
+C1598,Deal seeker
+C1599,Deal seeker
+C1600,Full-price loyal
+C1601,Occasional
+C1602,Full-price loyal
+C1603,Occasional
+C1604,Deal seeker
+C1605,Occasional
+C1606,Full-price loyal
+C1607,Deal seeker
+C1608,Deal seeker
+C1609,Occasional
+C1610,Deal seeker
+C1611,Occasional
+C1612,Occasional
+C1613,Occasional
+C1614,Full-price loyal
+C1615,Full-price loyal
+C1616,Full-price loyal
+C1617,Deal seeker
+C1618,Full-price loyal
+C1619,Occasional
+C1620,Full-price loyal
+C1621,Deal seeker
+C1622,Deal seeker
+C1623,Occasional
+C1624,Deal seeker
+C1625,Deal seeker
+C1626,Occasional
+C1627,Occasional
+C1628,Deal seeker
+C1629,Deal seeker
+C1630,Occasional
+C1631,Full-price loyal
+C1632,Deal seeker
+C1633,Full-price loyal
+C1634,Deal seeker
+C1635,Full-price loyal
+C1636,Occasional
+C1637,Deal seeker
+C1638,Occasional
+C1639,Full-price loyal
+C1640,Occasional
+C1641,Full-price loyal
+C1642,Deal seeker
+C1643,Full-price loyal
+C1644,Occasional
+C1645,Deal seeker
+C1646,Occasional
+C1647,Deal seeker
+C1648,Occasional
+C1649,Deal seeker
+C1650,Occasional
+C1651,Occasional
+C1652,Occasional
+C1653,Full-price loyal
+C1654,Occasional
+C1655,Deal seeker
+C1656,Full-price loyal
+C1657,Full-price loyal
+C1658,Full-price loyal
+C1659,Deal seeker
+C1660,Full-price loyal
+C1661,Full-price loyal
+C1662,Deal seeker
+C1663,Occasional
+C1664,Deal seeker
+C1665,Occasional
+C1666,Deal seeker
+C1667,Full-price loyal
+C1668,Deal seeker
+C1669,Full-price loyal
+C1670,Occasional
+C1671,Full-price loyal
+C1672,Occasional
+C1673,Deal seeker
+C1674,Full-price loyal
+C1675,Deal seeker
+C1676,Occasional
+C1677,Full-price loyal
+C1678,Deal seeker
+C1679,Occasional
+C1680,Occasional
+C1681,Deal seeker
+C1682,Deal seeker
+C1683,Full-price loyal
+C1684,Occasional
+C1685,Full-price loyal
+C1686,Occasional
+C1687,Occasional
+C1688,Deal seeker
+C1689,Full-price loyal
+C1690,Deal seeker
+C1691,Deal seeker
+C1692,Deal seeker
+C1693,Deal seeker
+C1694,Full-price loyal
+C1695,Deal seeker
+C1696,Full-price loyal
+C1697,Deal seeker
+C1698,Deal seeker
+C1699,Deal seeker
+C1700,Full-price loyal
+C1701,Deal seeker
+C1702,Full-price loyal
+C1703,Occasional
+C1704,Full-price loyal
+C1705,Full-price loyal
+C1706,Occasional
+C1707,Full-price loyal
+C1708,Occasional
+C1709,Occasional
+C1710,Occasional
+C1711,Deal seeker
+C1712,Occasional
+C1713,Full-price loyal
+C1714,Full-price loyal
+C1715,Deal seeker
+C1716,Occasional
+C1717,Deal seeker
+C1718,Occasional
+C1719,Deal seeker
+C1720,Full-price loyal
+C1721,Occasional
+C1722,Deal seeker
+C1723,Occasional
+C1724,Occasional
+C1725,Occasional
+C1726,Occasional
+C1727,Deal seeker
+C1728,Deal seeker
+C1729,Deal seeker
+C1730,Full-price loyal
+C1731,Full-price loyal
+C1732,Occasional
+C1733,Deal seeker
+C1734,Deal seeker
+C1735,Deal seeker
+C1736,Deal seeker
+C1737,Deal seeker
+C1738,Deal seeker
+C1739,Occasional
+C1740,Occasional
+C1741,Deal seeker
+C1742,Full-price loyal
+C1743,Deal seeker
+C1744,Deal seeker
+C1745,Occasional
+C1746,Deal seeker
+C1747,Occasional
+C1748,Deal seeker
+C1749,Deal seeker
+C1750,Occasional
+C1751,Full-price loyal
+C1752,Deal seeker
+C1753,Occasional
+C1754,Deal seeker
+C1755,Occasional
+C1756,Deal seeker
+C1757,Occasional
+C1758,Full-price loyal
+C1759,Full-price loyal
+C1760,Occasional
+C1761,Deal seeker
+C1762,Occasional
+C1763,Full-price loyal
+C1764,Deal seeker
+C1765,Occasional
+C1766,Deal seeker
+C1767,Full-price loyal
+C1768,Full-price loyal
+C1769,Deal seeker
+C1770,Deal seeker
+C1771,Deal seeker
+C1772,Occasional
+C1773,Occasional
+C1774,Deal seeker
+C1775,Occasional
+C1776,Deal seeker
+C1777,Occasional
+C1778,Occasional
+C1779,Occasional
+C1780,Occasional
+C1781,Occasional
+C1782,Occasional
+C1783,Full-price loyal
+C1784,Occasional
+C1785,Occasional
+C1786,Deal seeker
+C1787,Deal seeker
+C1788,Deal seeker
+C1789,Deal seeker
+C1790,Deal seeker
+C1791,Occasional
+C1792,Deal seeker
+C1793,Deal seeker
+C1794,Deal seeker
+C1795,Deal seeker
+C1796,Occasional
+C1797,Occasional
+C1798,Full-price loyal
+C1799,Deal seeker
+C1800,Deal seeker
+C1801,Deal seeker
+C1802,Full-price loyal
+C1803,Deal seeker
+C1804,Occasional
+C1805,Full-price loyal
+C1806,Deal seeker
+C1807,Full-price loyal
+C1808,Deal seeker
+C1809,Full-price loyal
+C1810,Full-price loyal
+C1811,Occasional
+C1812,Full-price loyal
+C1813,Full-price loyal
+C1814,Full-price loyal
+C1815,Deal seeker
+C1816,Full-price loyal
+C1817,Deal seeker
+C1818,Deal seeker
+C1819,Full-price loyal
+C1820,Occasional
+C1821,Occasional
+C1822,Occasional
+C1823,Full-price loyal
+C1824,Occasional
+C1825,Deal seeker
+C1826,Deal seeker
+C1827,Full-price loyal
+C1828,Occasional
+C1829,Occasional
+C1830,Full-price loyal
+C1831,Full-price loyal
+C1832,Deal seeker
+C1833,Deal seeker
+C1834,Deal seeker
+C1835,Full-price loyal
+C1836,Deal seeker
+C1837,Occasional
+C1838,Deal seeker
+C1839,Deal seeker
+C1840,Occasional
+C1841,Occasional
+C1842,Deal seeker
+C1843,Full-price loyal
+C1844,Occasional
+C1845,Occasional
+C1846,Occasional
+C1847,Deal seeker
+C1848,Occasional
+C1849,Full-price loyal
+C1850,Deal seeker
+C1851,Occasional
+C1852,Deal seeker
+C1853,Occasional
+C1854,Deal seeker
+C1855,Deal seeker
+C1856,Full-price loyal
+C1857,Occasional
+C1858,Occasional
+C1859,Deal seeker
+C1860,Deal seeker
+C1861,Occasional
+C1862,Deal seeker
+C1863,Full-price loyal
+C1864,Deal seeker
+C1865,Full-price loyal
+C1866,Deal seeker
+C1867,Occasional
+C1868,Deal seeker
+C1869,Deal seeker
+C1870,Occasional
+C1871,Deal seeker
+C1872,Deal seeker
+C1873,Full-price loyal
+C1874,Full-price loyal
+C1875,Full-price loyal
+C1876,Occasional
+C1877,Deal seeker
+C1878,Full-price loyal
+C1879,Occasional
+C1880,Deal seeker
+C1881,Full-price loyal
+C1882,Deal seeker
+C1883,Full-price loyal
+C1884,Full-price loyal
+C1885,Occasional
+C1886,Deal seeker
+C1887,Full-price loyal
+C1888,Occasional
+C1889,Occasional
+C1890,Full-price loyal
+C1891,Occasional
+C1892,Full-price loyal
+C1893,Full-price loyal
+C1894,Occasional
+C1895,Occasional
+C1896,Deal seeker
+C1897,Occasional
+C1898,Deal seeker
+C1899,Deal seeker
+C1900,Occasional
+C1901,Occasional
+C1902,Occasional
+C1903,Occasional
+C1904,Full-price loyal
+C1905,Deal seeker
+C1906,Occasional
+C1907,Occasional
+C1908,Full-price loyal
+C1909,Deal seeker
+C1910,Deal seeker
+C1911,Deal seeker
+C1912,Full-price loyal
+C1913,Deal seeker
+C1914,Occasional
+C1915,Deal seeker
+C1916,Full-price loyal
+C1917,Occasional
+C1918,Deal seeker
+C1919,Deal seeker
+C1920,Occasional
+C1921,Deal seeker
+C1922,Occasional
+C1923,Deal seeker
+C1924,Deal seeker
+C1925,Full-price loyal
+C1926,Occasional
+C1927,Occasional
+C1928,Deal seeker
+C1929,Full-price loyal
+C1930,Occasional
+C1931,Occasional
+C1932,Occasional
+C1933,Deal seeker
+C1934,Full-price loyal
+C1935,Deal seeker
+C1936,Deal seeker
+C1937,Deal seeker
+C1938,Deal seeker
+C1939,Full-price loyal
+C1940,Deal seeker
+C1941,Deal seeker
+C1942,Deal seeker
+C1943,Deal seeker
+C1944,Deal seeker
+C1945,Full-price loyal
+C1946,Occasional
+C1947,Deal seeker
+C1948,Full-price loyal
+C1949,Deal seeker
+C1950,Full-price loyal
+C1951,Full-price loyal
+C1952,Deal seeker
+C1953,Full-price loyal
+C1954,Deal seeker
+C1955,Full-price loyal
+C1956,Full-price loyal
+C1957,Occasional
+C1958,Deal seeker
+C1959,Full-price loyal
+C1960,Deal seeker
+C1961,Full-price loyal
+C1962,Deal seeker
+C1963,Deal seeker
+C1964,Deal seeker
+C1965,Deal seeker
+C1966,Deal seeker
+C1967,Deal seeker
+C1968,Deal seeker
+C1969,Deal seeker
+C1970,Deal seeker
+C1971,Deal seeker
+C1972,Deal seeker
+C1973,Full-price loyal
+C1974,Occasional
+C1975,Deal seeker
+C1976,Full-price loyal
+C1977,Full-price loyal
+C1978,Occasional
+C1979,Deal seeker
+C1980,Deal seeker
+C1981,Occasional
+C1982,Occasional
+C1983,Deal seeker
+C1984,Full-price loyal
+C1985,Deal seeker
+C1986,Full-price loyal
+C1987,Deal seeker
+C1988,Deal seeker
+C1989,Full-price loyal
+C1990,Deal seeker
+C1991,Full-price loyal
+C1992,Deal seeker
+C1993,Full-price loyal
+C1994,Full-price loyal
+C1995,Full-price loyal
+C1996,Full-price loyal
+C1997,Full-price loyal
+C1998,Occasional
+C1999,Full-price loyal
+C2000,Full-price loyal

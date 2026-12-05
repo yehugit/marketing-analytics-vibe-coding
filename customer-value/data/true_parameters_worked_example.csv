@@ -1,0 +1,10 @@
+"quantity","value"
+"share_loyal",0.25
+"r_loyal",0.95
+"r_casual",0.35
+"r",0.8
+"alpha",8
+"a",0.9
+"b",4
+"cal_end_week",78
+"hold_end_week",130

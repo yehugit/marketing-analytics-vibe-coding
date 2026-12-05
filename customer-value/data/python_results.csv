@@ -1,0 +1,16 @@
+quantity,value
+club_clv_direct,158.67009360630152
+club_clv_npf,158.67009360630152
+club_clv_npf_x1.10,174.53710296693168
+r_Rsummary,0.7810173272409888
+alpha_Rsummary,7.492153294387575
+a_Rsummary,1.0112075718953857
+b_Rsummary,4.67950276582906
+holdout_pred_Rsummary,5744.154456894859
+r_weekly,0.8684117697628997
+alpha_weekly,9.847730312999248
+a_weekly,0.9452820732097736
+b_weekly,4.290953122963825
+holdout_pred_weekly,5649.907097946033
+repeat_purchases_weekly,12890.0
+repeat_purchases_daily,13946.0

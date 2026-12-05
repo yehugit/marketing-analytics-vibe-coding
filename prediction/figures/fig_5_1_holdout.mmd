@@ -1,0 +1,6 @@
+flowchart LR
+  M["20,000 members"] --> T["Training set<br/>14,000"]
+  M -->|"set aside first"| S["Test set 6,000<br/>used once, at the end"]
+  T -->|"split into folds"| C["Cross-validation<br/>chooses settings"]
+  C --> F["Final model"]
+  F -->|"one honest score"| S

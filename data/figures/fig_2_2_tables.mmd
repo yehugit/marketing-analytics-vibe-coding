@@ -1,0 +1,10 @@
+flowchart TB
+  C["<b>customers.csv</b>: one row per customer<br/>customer_id | region | loyalty_tier<br/>C1111 | South | Silver"]
+  O["<b>orders.csv</b>: one row per order<br/>order_id | customer_id | date | order_total<br/>O12476 | C1111 | Jan 19 | 125.16<br/>O12048 | C1111 | Mar 12 | 55.77<br/>O09431 | C1111 | Sep 1 | 65.57<br/>O00010 | C1111 | Nov 27 | 301.48"]
+  L["<b>order_lines.csv</b>: one row per product in an order<br/>order_id | product_id | quantity | line_total<br/>O00010 | P007 | 2 | 200.24<br/>O00010 | P078 | 2 | 101.24"]
+  P["<b>products.csv</b>: one row per product<br/>product_id | primary_category<br/>P007 | Kitchen<br/>P078 | Decor"]
+  W["<b>web_categories.csv</b>: one row per product and website category<br/>product_id | category<br/>P007 | Kitchen<br/>P007 | Outdoor<br/>P078 | Decor"]
+  C -- "one customer, four orders" --> O
+  O -- "one order, two lines" --> L
+  L -- "each line, one product" --> P
+  P -- "P007 listed twice" --> W

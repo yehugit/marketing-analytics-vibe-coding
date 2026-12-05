@@ -1,0 +1,4 @@
+flowchart LR
+  E["Events<br/>one row per view, search,<br/>cart addition, purchase"] -->|"timeout rule"| S["Sessions"]
+  S -->|"cookie or app ID"| V["Visitors"]
+  V -->|"sign-in, when it happens"| P["People"]

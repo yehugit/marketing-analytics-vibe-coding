@@ -1,0 +1,4 @@
+"strategy","mean_seed_friends","mean_unique_friends","dashboard_adopting_friends","total_adopters","incremental_adopters","seed_cost","cost_per_incremental"
+"random",301,284,32,220,80,1150,14.38
+"hubs",2650,1939,493,332,192,2325,12.11
+"bridges",2625,1915,509,327,187,2312,12.36

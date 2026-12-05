@@ -1,0 +1,5 @@
+%%{init: {"flowchart": {"wrappingWidth": 450}}}%%
+flowchart LR
+  W["<b>Wide</b>: one row per category<br/>category | Jan | Feb | ... | Dec<br/>Kitchen | 43.0 | 42.3 | ... | 41.9<br/>Outdoor | 45.2 | 41.7 | ... | 36.6"]
+  L["<b>Long</b>: one row per category and month<br/>category | month | revenue<br/>Kitchen | Jan | 43.0<br/>Kitchen | Feb | 42.3<br/>...<br/>Outdoor | Dec | 36.6"]
+  W -- "month moves from the column names into a column" --> L
