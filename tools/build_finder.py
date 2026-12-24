@@ -25,7 +25,8 @@ input{width:100%;font:16px system-ui,sans-serif;padding:9px 12px;border:1px soli
 .prompt button{position:absolute;top:8px;right:8px;font:12px system-ui,sans-serif;border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer}
 .tag{font:600 11px system-ui,sans-serif;color:#7a5200;background:#fdf1d8;border-radius:4px;padding:1px 6px;white-space:nowrap}
 .note{font:13px system-ui,sans-serif;color:var(--muted)}ul{margin:4px 0;padding-left:1.2em}
-</style></head><body><header><span class="title">Marketing Analytics with Vibe Coding</span>
+</style><script src="/analytics.js" async></script>
+</head><body><header><span class="title">Marketing Analytics with Vibe Coding</span>
 <a href="../index.html">Home</a><a href="../exercises/index.html">Exercises</a></header><main>
 <h1>What do you want to know?</h1><p class="lead">Pick the question you are trying to answer. You will see the data it takes, the methods that answer it, the trap to watch for, and prompts to start from. Questions marked Beyond the book are not covered in the book; they point to the chapters whose methods they build on.</p>
 <div><input id="s" placeholder="Search questions, methods, or data" aria-label="Search"><div id="list"></div></div>

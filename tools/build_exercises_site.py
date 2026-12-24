@@ -52,7 +52,8 @@ btn&&btn.addEventListener('click',()=>{const on=btn.getAttribute('aria-pressed')
 def page(title, body, ch=""):
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title>
-<style>{CSS}</style></head><body data-ch="{ch}"><header><span class="title">Marketing Analytics with Vibe Coding</span>
+<style>{CSS}</style><script src="/analytics.js" async></script>
+</head><body data-ch="{ch}"><header><span class="title">Marketing Analytics with Vibe Coding</span>
 <a href="../index.html">Home</a><a href="../finder/index.html">Question finder</a><a href="index.html">All chapters</a></header><main>{body}</main><script>{JS}</script></body></html>"""
 
 def parse(md):
