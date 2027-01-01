@@ -12,6 +12,7 @@ linearmodels>=6.0
 numpy-financial>=1.0
 lifetimes>=0.11
 librosa>=0.10
-pymc>=5.16
-arviz>=0.19
+pymc==6.4.0       # Chapter 10: later releases did not reproduce the printed results
+pytensor==3.3.8
+arviz==1.3.0
 econml>=0.15
